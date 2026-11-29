@@ -6,11 +6,11 @@
     },
     "2": {
       "state": "🟢",
-      "notes": "SPX 11-27 收 7297.49 未创 252 日收盘新高（距 10-06 −6.67%）→前提不成立；barchart JS 空壳/stockcharts 405/检索无读数"
+      "notes": "SPX 11-27 收 7297.49 未创 252 日收盘新高（距 10-06 −6.67%）→前提不成立；barchart JS 空壳/stockcharts 405；第三源 ChartRow 60%（297/497）@11-27 仅参考、非文档化口径"
     },
     "3": {
       "state": "⚪️",
-      "notes": "Flow Show/转载/x.com 三段检索 2 轮无 10-16 之后可核实读数；上次 7.4 @2026-10-16，滞后 6 周"
+      "notes": "Flow Show/转载/x.com 三段检索 2 轮无 10-16 之后可核实读数（Newsquawk 6.6 为 2026-05-01 旧闻已剔除）；上次 7.4 @2026-10-16，滞后 6 周"
     },
     "4": {
       "state": "🔴",
@@ -22,11 +22,11 @@
     },
     "6": {
       "state": "🟢",
-      "notes": "SPX 未创新高→前提不成立；stockcharts $NYAD 405、检索无读数"
+      "notes": "SPX 未创新高→前提不成立；stockcharts $NYAD 405、mcoscillator 403、检索无读数"
     },
     "7": {
       "state": "⚪️",
-      "notes": "naaim.org 订阅制/延迟3个月、转载与 ycharts 无 11-19/11-25 期；上次 72.9 @2026-11-13，滞后 2 周"
+      "notes": "naaim.org 订阅制/公开页延迟3个月、检索最新仍为 11-13 期；上次 72.9 @2026-11-13，滞后 2 周"
     },
     "8": {
       "state": "🟢",
@@ -46,35 +46,35 @@
     },
     "12": {
       "state": "⚪️",
-      "notes": "GuruFocus 403、openinsider 503×2；上次 0.23 @2026-07，滞后约 17 周"
+      "notes": "GuruFocus 403、转载检索无 2026 读数、openinsider 503；上次 0.23 @2026-07，滞后约 17 周"
     },
     "13": {
       "state": "🔴",
-      "notes": "IPO 金额 YTD $230.3B +533.3%（最大单 Anthropic $81.3B 占 35.3%，剔除后 $149.0B 仍 >+100%）；件数 124 −36.1% @11-28 Renaissance"
+      "notes": "IPO 金额 YTD $230.3B +533.3%；件数 124 −36.1% @11-29 Renaissance；最大单集中度本次未取得（N/A）"
     },
     "14": {
       "state": "🟢",
-      "notes": "BTC −0.0023% / ETH −0.0085% / SOL −0.0062% per 8h（Hyperliquid，Binance 451）"
+      "notes": "BTC +0.0005% / ETH +0.0061% / SOL +0.0063% per 8h（Hyperliquid，Binance 451）"
     },
     "15": {
       "state": "⚪️",
-      "notes": "coinglass v4 API key missing/fapi 无 data/网页汇总格未加载/两轮检索无当日读数；上次 $48.7M（多 $27.8M/空 $20.9M）@2026-11-01，滞后约 3.9 周"
+      "notes": "coinglass v4 API key missing/fapi 无 data/网页汇总格 JS 未加载/两轮检索无当日读数；上次 $48.7M（多 $27.8M/空 $20.9M）@2026-11-01，滞后 4 周"
     },
     "16": {
       "state": "🟢",
-      "notes": "CoinGecko 57.81% @11-28；24h +2.27%（相对）上升；7d +0.36%（基准 11-21 同源）"
+      "notes": "CoinGecko 58.55% @11-29；24h +3.63%（相对）上升；7d +1.56%（基准 11-22 同源）"
     },
     "17": {
       "state": "🔴",
-      "notes": "稳定币 $243.25B @11-28，7d −$0.22B 净流出；14d −$1.35B；1d +$0.27B"
+      "notes": "稳定币 $243.23B @11-29，7d −$0.32B 净流出；14d −$1.54B；1d −$0.02B"
     },
     "18": {
-      "state": "🟢",
-      "notes": "SP500 隐含 −0.03%（对 ^GSPC 11-27 收 7297.49，--spx）；XYZ100 −0.16%（对 FRED ^NDX 11-27 收 26726.39，滞后 1 天）；资金费率年化 +5.47%"
+      "state": "🟡",
+      "notes": "隐含跳空 SP500 +0.11%（对 ^GSPC 11-27 收 7297.49，--spx）/ XYZ100 +0.02%（对 FRED ^NDX 11-27，滞后 2 天）；资金费率腿 XYZ100 年化 −34.59% < −10%（强烈对冲需求）；SP500 +3.50%"
     },
     "19": {
       "state": "🟢",
-      "notes": "SPX +1.60% = 0.78σ @11-27；BTC −0.22% = 0.09σ @11-28"
+      "notes": "SPX +1.60% = 0.78σ @11-27；BTC −0.09% = 0.04σ @11-29"
     },
     "20": {
       "state": "🔴",
@@ -110,7 +110,7 @@
     },
     "28": {
       "state": "⚪️",
-      "notes": "multpl.com curl exit 35 ×3 + web_fetch 503；上次 36.44 @2026-11-20，滞后 1 周"
+      "notes": "multpl.com curl exit 35 ×3 + web_fetch 503 ×2；上次 36.44 @2026-11-20，滞后 1 周"
     },
     "29": {
       "state": "🔴",
@@ -168,18 +168,10 @@
       "dma200_slope_positive": true
     }
   },
-  "date": "2026-11-28",
-  "updated_at": "2026-11-28 08:06:15+0000",
+  "date": "2026-11-29",
+  "updated_at": "2026-11-29 08:07:18+0000",
   "written_by": "snapshot.py",
   "history": [
-    {
-      "date": "2026-11-14",
-      "trigger_count": 0,
-      "unknown_count": 2,
-      "strategic_baseline_pct": 100,
-      "tactical_state": "🟡",
-      "above_200dma": true
-    },
     {
       "date": "2026-11-15",
       "trigger_count": 0,
@@ -278,6 +270,14 @@
     },
     {
       "date": "2026-11-28",
+      "trigger_count": 1,
+      "unknown_count": 2,
+      "strategic_baseline_pct": 100,
+      "tactical_state": "🟡",
+      "above_200dma": false
+    },
+    {
+      "date": "2026-11-29",
       "trigger_count": 1,
       "unknown_count": 2,
       "strategic_baseline_pct": 100,
