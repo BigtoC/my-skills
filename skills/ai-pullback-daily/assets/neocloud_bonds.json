@@ -24,10 +24,10 @@
       "rating_cohort": "single_b",
       "note": "公司层无担保高收益债",
       "quote": {
-        "price": 76.356,
-        "as_of": "2026-11-30",
-        "source": "onvista https://www.onvista.de/anleihen/A4EWUB (HTTP 200); ISIN USU2069EAE06; fetched 2026-11-30 ~17:10 ET (postclose, European venues closed). Baader Trading (Echtzeit) 76,356 % 'heute, 21:59:42' CET (= 15:59:42 ET 2026-11-30), change +1,830 / +2,46 %, volume 'unbekannt'; bid 74,021 / ask 78,690 @21:59 (1.200.000). Other venues: Frankfurt (verzoegert) 75,660 % 'heute, 07:16:50' CET (= 01:16:50 ET), change -0,450 / -0,59 %, 0 Nom.; Quotrix last 97,782 % dated 07.07.2026 (stale), bid 74,056 / ask 78,575 @20:16 CET. Kursdatum 27.11.2026, Berechnungskurs 71,828 % (Berechnungszeitpunkt 30.11.2026), Stueckzinsen 4,411 %. Not labelled clean/dirty, treated as clean. Postclose run (17:10 ET, European venues closed; RUN_MODE=postclose) -> quote_kind 'close_clean'.",
-        "quote_kind": "close_clean"
+        "price": 77.0,
+        "as_of": "2026-12-01",
+        "source": "onvista https://www.onvista.de/anleihen/A4EWUB (HTTP 200); ISIN USU2069EAE06; fetched 2026-12-01 ~14:05 CET (~08:05 ET; European venues OPEN, intraday). Baader Trading (Echtzeit) 77,000 % 'heute, 14:05:29' CET (= 08:05:29 ET 2026-12-01), change +0,645 / +0,84 %, volume 'unbekannt'; bid 74,990 / ask 79,010 @14:05 (1.200.000). The last-price timestamp matches the bid/ask update minute and volume is 'unbekannt', so the page does not show whether this was an executed trade. Other venues: Frankfurt (verzoegert) 76,460 % 'heute, 07:20:40' CET (= 01:20:40 ET), change +0,800 / +1,06 %, 0 Nom., bid 77,200 / ask 79,950 @13:07 (50.000); Quotrix last 97,782 % dated 07.07.2026 13:27:15 (stale), bid 77,100 / ask 79,010 @14:05. Kursdatum 30.11.2026, Berechnungskurs 74,403 % (Berechnungszeitpunkt 01.12.2026), Stueckzinsen 4,411 %. Not labelled clean/dirty; treated as clean. Run-day intraday print. The parent sets quote_kind. Pre-market run (RUN_MODE=postclose, premarket window ~09:05 ET); as_of = RUN_DATE 2026-12-01 -> quote_kind 'intraday_indicative'.",
+        "quote_kind": "intraday_indicative"
       }
     },
     {
@@ -45,10 +45,10 @@
       "note": "公司层无担保高收益债，本组规模最大 → 作为 L1 基准债",
       "is_l1_benchmark": true,
       "quote": {
-        "price": 75.25,
-        "as_of": "2026-11-30",
-        "source": "onvista https://www.onvista.de/anleihen/A4EUCN (HTTP 200); ISIN USU2069EAC40; fetched 2026-11-30 ~17:10 ET (postclose, European venues closed). Frankfurt (verzoegert) 75,250 % 'heute, 16:20:06' CET (= 10:20:06 ET 2026-11-30), change +1,750 / +2,38 %, 0 Nom. Other venues: Duesseldorf (Echtzeit) 74,280 % 'heute, 08:01:55' CET (= 02:01:55 ET), change +1,130 / +1,54 %, 0 Nom.; Quotrix last 84,444 % dated 11.11.2026 13:41:43 (stale), Quotrix bid 75,250 (50.000) / ask 79,274 @18:45 CET (date not shown). Kursdatum 11.11.2026, Berechnungskurs 84,444 % (stale Quotrix-based, Berechnungszeitpunkt 30.11.2026), Stueckzinsen 1,679 %. Not labelled clean/dirty, treated as clean. Postclose run (17:10 ET, European venues closed; RUN_MODE=postclose) -> quote_kind 'close_clean'.",
-        "quote_kind": "close_clean"
+        "price": 76.125,
+        "as_of": "2026-12-01",
+        "source": "onvista https://www.onvista.de/anleihen/A4EUCN (HTTP 200); ISIN USU2069EAC40; fetched 2026-12-01 ~14:05 CET (~08:05 ET; European venues OPEN, intraday). Frankfurt (verzoegert) 76,125 % 'heute, 13:40:06' CET (= 07:40:06 ET 2026-12-01), change +0,875 / +1,16 %, 0 Nom.; bid 76,170 (50.000) / ask 81,215 @13:50 CET. Other venues: Duesseldorf (Echtzeit) 75,350 % 'heute, 08:06:13' CET (= 02:06:13 ET), change +1,070 / +1,44 %, 0 Nom., bid 76,470 / ask 81,410 @14:05; Quotrix last 84,444 % dated 11.11.2026 13:41:43 (stale), 10.000 Nom., bid 76,463 (50.000) / ask 81,407 @14:05 CET. Kursdatum 11.11.2026, Berechnungskurs 84,444 % (stale Quotrix-based, Berechnungszeitpunkt 30.11.2026), Stueckzinsen 1,679 %. Not labelled clean/dirty; treated as clean. Price dated the run day (2026-12-01) and printed intraday, not a close. The parent sets quote_kind. Pre-market run (RUN_MODE=postclose, premarket window ~09:05 ET); as_of = RUN_DATE 2026-12-01 -> quote_kind 'intraday_indicative'.",
+        "quote_kind": "intraday_indicative"
       }
     },
     {
@@ -65,10 +65,10 @@
       "rating_cohort": "single_b",
       "note": "公司层无担保高收益债",
       "quote": {
-        "price": 76.0,
-        "as_of": "2026-11-30",
-        "source": "onvista https://www.onvista.de/anleihen/A4EEQ4 (HTTP 200); ISIN USU2069EAB66; fetched 2026-11-30 ~17:10 ET (postclose). Only venue Frankfurt (verzoegert) 76,000 % 'heute, 07:16:50' CET (= 01:16:50 ET 2026-11-30), change 0,000 / 0,00 %, 0 Nom.; bid/ask displayed as 0,000 with no time. Kursdatum 27.11.2026, Berechnungskurs 76,000 % (Berechnungszeitpunkt 30.11.2026), Stueckzinsen 3,025 %. Not labelled clean/dirty, treated as clean. Same value as stored 2026-11-27/30 prints. Postclose run (17:10 ET, European venues closed; RUN_MODE=postclose) -> quote_kind 'close_clean'.",
-        "quote_kind": "close_clean"
+        "price": 77.58,
+        "as_of": "2026-12-01",
+        "source": "onvista https://www.onvista.de/anleihen/A4EEQ4 (HTTP 200); ISIN USU2069EAB66; fetched 2026-12-01 ~14:05 CET (~08:05 ET; European venues OPEN, intraday). Only venue Frankfurt (verzoegert) 77,580 % 'heute, 07:20:40' CET (= 01:20:40 ET 2026-12-01), change +1,580 / +2,08 %, 0 Nom.; bid 78,000 'heute, 08:15:41' (14.000) / ask 82,855 'heute, 13:42:00' (20.000); spread 4,855 / 5,86 %. The displayed bid (78,000) is above the last price. Kursdatum 30.11.2026, Berechnungskurs 76,000 % (Berechnungszeitpunkt 01.12.2026), Stueckzinsen 3,025 %. Not labelled clean/dirty; treated as clean. Run-day print from early morning CET (before 08:00 CET). The parent sets quote_kind. Pre-market run (RUN_MODE=postclose, premarket window ~09:05 ET); as_of = RUN_DATE 2026-12-01 -> quote_kind 'intraday_indicative'.",
+        "quote_kind": "intraday_indicative"
       }
     },
     {
@@ -86,10 +86,10 @@
       "rating_cohort": "single_b",
       "note": "欧元计价，不与美债曲线比；只对 EUR HY 指数(BAMLHE00EHYIOAS)做相对比较",
       "quote": {
-        "price": 73.936,
-        "as_of": "2026-11-30",
-        "source": "onvista https://www.onvista.de/anleihen/A4EWUD (HTTP 200); ISIN XS3333139288; EUR; fetched 2026-11-30 ~17:10 ET (postclose). Baader Trading (Echtzeit) 73,936 % 'heute, 21:59:04' CET (= 15:59:04 ET 2026-11-30), change +0,466 / +0,63 %, volume 'unbekannt'; bid 72,471 / ask 75,400 @21:59 (1.000.000). Other venues: Stuttgart (Echtzeit) 71,218 % 'heute, 15:05:24' CET (= 09:05:24 ET), change +0,968 / +1,38 %, 0 Nom.; Frankfurt 75,835 % dated 20.11.2026 07:13:33 (stale). Kursdatum 27.11.2026, Berechnungskurs 74,377 % (Berechnungszeitpunkt 29.11.2026), Stueckzinsen 3,919 %. Not labelled clean/dirty, treated as clean. Postclose run (17:10 ET, European venues closed; RUN_MODE=postclose) -> quote_kind 'close_clean'.",
-        "quote_kind": "close_clean"
+        "price": 74.508,
+        "as_of": "2026-12-01",
+        "source": "onvista https://www.onvista.de/anleihen/A4EWUD (HTTP 200); ISIN XS3333139288; EUR; fetched 2026-12-01 ~14:05 CET (~08:05 ET; European venues OPEN, intraday). Baader Trading (Echtzeit) 74,508 % 'heute, 14:02:47' CET (= 08:02:47 ET 2026-12-01), change +0,572 / +0,77 %, volume 'unbekannt'; bid 72,005 / ask 77,010 @14:02 (1.000.000). Other venues: Stuttgart (Echtzeit) 73,487 % 'heute, 14:00:05' CET (= 08:00:05 ET), change +2,269 / +3,19 %, 0 Nom., bid 73,487 / ask 74,715 @14:02 (550.000); Frankfurt 75,835 % dated 20.11.2026 07:13:33 (stale). Kursdatum 30.11.2026, Berechnungskurs 74,377 % (Berechnungszeitpunkt 01.12.2026), Stueckzinsen 3,919 %. Not labelled clean/dirty; treated as clean. Run-day intraday print. The parent sets quote_kind. Pre-market run (RUN_MODE=postclose, premarket window ~09:05 ET); as_of = RUN_DATE 2026-12-01 -> quote_kind 'intraday_indicative'.",
+        "quote_kind": "intraday_indicative"
       }
     },
     {
