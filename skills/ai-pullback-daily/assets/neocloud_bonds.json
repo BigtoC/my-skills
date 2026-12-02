@@ -24,9 +24,9 @@
       "rating_cohort": "single_b",
       "note": "公司层无担保高收益债",
       "quote": {
-        "price": 78.046,
-        "as_of": "2026-12-01",
-        "source": "onvista https://www.onvista.de/anleihen/A4EWUB (HTTP 200); ISIN USU2069EAE06; fetched 2026-12-01 ~23:10 CET (~17:10 ET; European venues CLOSED, end-of-day). Baader Trading 78,046 % 'heute, 21:58:50' CET (= 15:58:50 ET 2026-12-01), change +1,690 / +2,21 %, volume 'unbekannt'; bid 76,199 / ask 79,892 @21:58 CET (1.200.000 each); spread 3,693 / 4,62 %. The last price equals the bid/ask midpoint ((76,199+79,892)/2 = 78,0455) and its timestamp matches the quote-update minute with volume 'unbekannt' -> looks quote-derived, not evidenced as an executed trade. Other venues: Frankfurt 76,460 % 'heute, 07:20:40' CET (= 01:20:40 ET), change +0,800 / +1,06 %, 0 Nom., bid/ask 0,000 (none shown); Quotrix last 97,782 % dated 07.07.2026 13:27:15 (stale), 50.000 Nom., bid 76,189 / ask 79,582 @20:29 CET (20.000). Kursdatum 30.11.2026, Berechnungskurs 74,403 %, Stueckzinsen 4,411 %. Not labelled clean/dirty; treated as clean. Prior stored value 77,000 (Baader 14:05 CET intraday) = midpoint of that time's 74,990/79,010 quote. Postclose run (~17:10 ET, European venues closed) -> quote_kind 'close_clean'.",
+        "price": 78.191,
+        "as_of": "2026-12-02",
+        "source": "onvista https://www.onvista.de/anleihen/A4EWUB (HTTP 200); ISIN USU2069EAE06; fetched 2026-12-02 ~23:10 CET (~17:10 ET; European venues closed). Venue: Baader Trading (Echtzeit) 78,191 % 'heute, 21:59:36' CET (= 15:59:36 ET 2026-12-02), change +0,145 / +0,19 %, volume 'unbekannt'; bid 75,219 / ask 81,162 @21:59 CET (1.200.000 each), spread 5,943 / 7,32 %. Last price equals the bid/ask midpoint ((75,219+81,162)/2 = 78,1905) at the same minute with volume 'unbekannt' -> quote-derived midpoint, not evidenced as an executed trade. Venue chosen for continuity with the prior stored record (Baader). Other venues: Frankfurt (verzoegert) 78,430 % 'heute, 07:00:42' CET (= 01:00:42 ET), change +1,970 / +2,58 %, 0 Nom., bid/ask 0,000 (none shown); Quotrix (Echtzeit) last 97,782 % dated 07.07.2026 13:27:15 (stale), 50.000 Nom., bid 75,790 / ask 80,590 @20:23 CET (= 14:23 ET; 20.000 each). Kursdatum 01.12.2026, Berechnungskurs 76,343 %, Stueckzinsen 4,438 %. Not labelled clean/dirty; treated as clean. Postclose run (~17:10 ET, European venues closed) -> quote_kind 'close_clean'.",
         "quote_kind": "close_clean"
       }
     },
@@ -45,9 +45,9 @@
       "note": "公司层无担保高收益债，本组规模最大 → 作为 L1 基准债",
       "is_l1_benchmark": true,
       "quote": {
-        "price": 77.465,
-        "as_of": "2026-12-01",
-        "source": "onvista https://www.onvista.de/anleihen/A4EUCN (HTTP 200); ISIN USU2069EAC40; fetched 2026-12-01 ~23:10 CET (~17:10 ET; European venues CLOSED, end-of-day). Frankfurt (verzoegert) 77,465 % 'heute, 16:20:07' CET (= 10:20:07 ET 2026-12-01), change +2,215 / +2,94 %, 0 Nom., no bid/ask shown -> latest run-day last print across venues; 0 Nom. volume, so not evidenced as an executed trade. Other venues: Quotrix (Echtzeit) last 84,444 % dated 11.11.2026 13:41:43 (stale), 10.000 Nom., bid 77,464 (50.000) / ask 81,395 (0) @18:45 CET (= 12:45 ET), spread 3,931 / 4,83 % (Frankfurt last 77,465 is 0,001 above this Quotrix bid); Duesseldorf (Echtzeit) 75,350 % 'heute, 08:06:13' CET (= 02:06:13 ET), change +1,070 / +1,44 %, 0 Nom., no bid/ask shown. Kursdatum 11.11.2026, Berechnungskurs 84,444 % (stale Quotrix-based, Berechnungszeitpunkt 30.11.2026), Stueckzinsen 1,679 %. Not labelled clean/dirty; treated as clean. Postclose run (~17:10 ET, European venues closed) -> quote_kind 'close_clean'.",
+        "price": 77.57,
+        "as_of": "2026-12-02",
+        "source": "onvista https://www.onvista.de/anleihen/A4EUCN (HTTP 200); ISIN USU2069EAC40; fetched 2026-12-02 ~23:10 CET (~17:10 ET; European venues closed). Venue: Frankfurt (verzoegert) 77,570 % 'heute, 16:29:37' CET (= 10:29:37 ET 2026-12-02), change +0,105 / +0,14 %, 0 Nom., no bid/ask shown -> latest run-day last print across venues; 0 Nom. volume, not evidenced as an executed trade. Venue matches the prior stored record (Frankfurt). Other venues: Quotrix (Echtzeit) last 84,444 % dated 11.11.2026 13:41:43 (stale), 10.000 Nom., bid 77,566 (20.000) / ask 83,687 (0) @16:19 CET (= 10:19 ET), spread 6,121 / 7,31 %; Duesseldorf (Echtzeit) 76,540 % 'heute, 08:01:43' CET (= 02:01:43 ET), change +1,190 / +1,58 %, 0 Nom., no bid/ask shown. Kursdatum 11.11.2026, Berechnungskurs 84,444 % (stale Quotrix-based), Stueckzinsen 1,706 %. Extraction note: page cells not uniformly labelled; Quotrix row column mapping is the least certain. Not labelled clean/dirty; treated as clean. Postclose run (~17:10 ET, European venues closed) -> quote_kind 'close_clean'.",
         "quote_kind": "close_clean"
       }
     },
@@ -65,9 +65,9 @@
       "rating_cohort": "single_b",
       "note": "公司层无担保高收益债",
       "quote": {
-        "price": 77.58,
-        "as_of": "2026-12-01",
-        "source": "onvista https://www.onvista.de/anleihen/A4EEQ4 (HTTP 200); ISIN USU2069EAB66; fetched 2026-12-01 ~23:10 CET (~17:10 ET; European venues CLOSED, end-of-day). Only venue Frankfurt (verzoegert) 77,580 % 'heute, 07:20:40' CET (= 01:20:40 ET 2026-12-01), change +1,580 / +2,08 %, 0 Nom.; no bid/ask shown at this fetch (0,000 / 0,00 % in an unlabelled column). This is the same single early-morning print as the ~14:05 CET fetch (unchanged; no later print on 2026-12-01); 0 Nom. volume, not evidenced as an executed trade. Kursdatum 30.11.2026, Berechnungskurs 76,000 % (Berechnungszeitpunkt 01.12.2026), Stueckzinsen 3,025 %. Not labelled clean/dirty; treated as clean. Postclose run (~17:10 ET, European venues closed) -> quote_kind 'close_clean'.",
+        "price": 78.605,
+        "as_of": "2026-12-02",
+        "source": "onvista https://www.onvista.de/anleihen/A4EEQ4 (HTTP 200); ISIN USU2069EAB66; fetched 2026-12-02 ~23:10 CET (~17:10 ET; European venues closed). Only venue Frankfurt (verzoegert) 78,605 % 'heute, 07:00:43' CET (= 01:00:43 ET 2026-12-02), change +1,025 / +1,32 %, 0 Nom. (Vol. gesamt '-'); no bid/ask shown (0,000 / 0,00 %). Single early-morning print, no later print on 2026-12-02; 0 Nom. volume, not evidenced as an executed trade. Kursdatum 01.12.2026, Berechnungskurs 77,580 %, Stueckzinsen 3,050 %. Not labelled clean/dirty; treated as clean. Postclose run (~17:10 ET, European venues closed) -> quote_kind 'close_clean'.",
         "quote_kind": "close_clean"
       }
     },
@@ -86,9 +86,9 @@
       "rating_cohort": "single_b",
       "note": "欧元计价，不与美债曲线比；只对 EUR HY 指数(BAMLHE00EHYIOAS)做相对比较",
       "quote": {
-        "price": 75.046,
-        "as_of": "2026-12-01",
-        "source": "onvista https://www.onvista.de/anleihen/A4EWUD (HTTP 200); ISIN XS3333139288; EUR; fetched 2026-12-01 ~23:10 CET (~17:10 ET; European venues CLOSED, end-of-day). Baader Trading (Echtzeit) 75,046 % 'heute, 21:53:08' CET (= 15:53:08 ET 2026-12-01), change +1,110 / +1,50 %, volume 'unbekannt'; bid 73,622 / ask 76,469 @21:53 CET (1.000.000 each), spread 2,847 / 3,72 %. The last price equals the bid/ask midpoint ((73,622+76,469)/2 = 75,0455) with matching timestamp and volume 'unbekannt' -> looks quote-derived, not evidenced as an executed trade. Venue chosen for continuity with the prior stored record (Baader). Other venues: Stuttgart (Echtzeit) 73,700 % 'heute, 20:45:02' CET (= 14:45:02 ET), change +2,482 / +3,49 %, 0 Nom., no bid/ask shown; Frankfurt (verzoegert) 75,835 % dated 20.11.2026 07:13:33 (stale), change -0,135 / -0,18 %, 0 Nom. Kursdatum 30.11.2026, Berechnungskurs 74,377 % (Berechnungszeitpunkt 01.12.2026), Stueckzinsen 3,919 %. Not labelled clean/dirty; treated as clean. Postclose run (~17:10 ET, European venues closed) -> quote_kind 'close_clean'.",
+        "price": 75.481,
+        "as_of": "2026-12-02",
+        "source": "onvista https://www.onvista.de/anleihen/A4EWUD (HTTP 200); ISIN XS3333139288; EUR; fetched 2026-12-02 ~23:10 CET (~17:10 ET; European venues closed). Venue: Baader Trading (Echtzeit) 75,481 % 'heute, 18:45:12' CET (= 12:45:12 ET 2026-12-02), change +0,435 / +0,58 %, volume 'unbekannt'; bid 74,064 / ask 76,897 @18:45 CET (1.000.000 each), spread 2,833 / 3,68 %. Last price equals the bid/ask midpoint ((74,064+76,897)/2 = 75,4805) at the same minute with volume 'unbekannt' -> quote-derived midpoint, not evidenced as an executed trade. Venue chosen for continuity with the prior stored record (Baader). Other venues: Stuttgart (Echtzeit) 73,732 % 'heute, 18:03:14' CET (= 12:03:14 ET), change +0,032 / +0,04 %, 0 Nom., bid 73,732 / ask 76,836 @18:03 CET (550.000 each), spread 3,104 / 4,04 %; Frankfurt (verzoegert) 75,835 % dated 20.11.2026 07:13:33 (stale), 0 Nom., no bid/ask. Kursdatum 01.12.2026, Berechnungskurs 74,377 % (Berechnungszeitpunkt 02.12.2026), Stueckzinsen 3,943 %. Not labelled clean/dirty; treated as clean. Postclose run (~17:10 ET, European venues closed) -> quote_kind 'close_clean'.",
         "quote_kind": "close_clean"
       }
     },
@@ -516,6 +516,20 @@
         "status": "priced",
         "purpose": "Finance ~$47.3bn of NVIDIA Rubin GPU equipment leased to SpaceX for ~5 years",
         "source": "Bloomberg via https://finance.yahoo.com/technology/ai/articles/spacex-sells-32-billion-ai-234112045.html (HTTP 200, article 2026-11-20): priced 'on Thursday' -> 2026-11-19 inferred; Class A3 yield 8.259% vs avg US high-grade 5.95% that day; ~$26bn pre-committed, final ~$6bn of A3 offered Thursday; Goldman Sachs and Apollo ran the deal; CreditSights called pricing 'really wide'. Other tranche terms, ratings, initial talk, OID not disclosed -> null. Likely funds the xAI/Apollo GPU master finance lease commitment (CCIR row 2026-10-24, SpaceX 8-K acc. 0001104659-26-118614) — relation not confirmed. Fixed yield; no SOFR spread. Issuer is not a neocloud; AI compute financing."
+      },
+      {
+        "date": "2026-11-25",
+        "issuer": "Compass Datacenters",
+        "instrument": "Asset-backed securities offering backed by six data centers (216 MW total; each leased to a AAA-rated tenant under a separate 15-year lease)",
+        "size_usd_mm": 380,
+        "base_rate": null,
+        "initial_spread_bp": null,
+        "final_spread_bp": null,
+        "initial_oid": null,
+        "final_oid": null,
+        "status": "postponed",
+        "purpose": "Data center ABS financing (six stabilised, leased data centers)",
+        "source": "Bloomberg 2026-11-25 (paywalled, not read) via The CRE Report 2026-11-30 https://thecrereport.substack.com/p/a-cooling-failure-just-delayed-a (HTTP 200): company 'has postponed' the offering (headline: 'delayed'; 'pulled' not used) after a cooling failure at one facility breached that site's environmental SLA and investors withdrew; no longer expects to complete the deal this year, plans to return to the ABS market in 2027. fourweekmba mirror HTTP 403. Pricing terms not visible (paywalled) -> base rate / spread / OID null, not estimated. date = Bloomberg report date. Issuer is a data center developer, not a neocloud and not on the dispatched issuer list."
       }
     ]
   },
