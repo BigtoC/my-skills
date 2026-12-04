@@ -24,10 +24,10 @@
       "rating_cohort": "single_b",
       "note": "公司层无担保高收益债",
       "quote": {
-        "price": 79.12,
-        "as_of": "2026-12-03",
-        "source": "onvista https://www.onvista.de/anleihen/A4EWUB (HTTP 200); ISIN USU2069EAE06; fetched 2026-12-03 ~17:05 ET (~23:05 CET; postclose run, European venues closed at fetch time). Venue: Baader Trading (Echtzeit) 79,120 % 'heute, 21:57:50' CET (= 15:57:50 ET 2026-12-03), change +0,930 / +1,19 %, volume 'unbekannt'; bid 76,795 / ask 81,445 @21:57 CET (1.200.000 each), spread 4,650 / 5,71 %. Last price equals the bid/ask midpoint ((76,795+81,445)/2 = 79,120) at the same minute with volume 'unbekannt' -> quote-derived midpoint, not evidenced as an executed trade. Venue chosen for continuity with the prior stored record (Baader). Other venues: Frankfurt (verzoegert) 78,000 % 'heute, 07:01:11' CET (= 01:01:11 ET), change -0,430 / -0,55 %, 0 Nom., bid/ask not shown; Quotrix (Echtzeit) last 97,782 % dated 07.07.2026 13:27:15 (stale), 50.000 Nom., bid 77,125 / ask 81,306 @20:29 CET (20.000 each), spread 4,181 / 5,14 %. Kursdatum 02.12.2026, Berechnungskurs 76,853 % (Berechnungszeitpunkt 03.12.2026), Stueckzinsen 4,465 %. Not labelled clean/dirty; treated as clean. as_of 2026-12-03 = venue print date = run date (US/Eastern); Postclose run (17:05 ET, European venues closed; as_of = day's last venue print) -> quote_kind 'close_clean'.",
-        "quote_kind": "close_clean"
+        "price": 77.156,
+        "as_of": "2026-12-04",
+        "source": "onvista https://www.onvista.de/anleihen/A4EWUB (HTTP 200); ISIN USU2069EAE06; fetched 2026-12-04 ~14:05 CET (~08:05 ET; European venues open). Venue Baader Trading (Echtzeit) 77,156 % 'heute, 14:04:57' CET (= 08:04:57 ET 2026-12-04), change -1,965 / -2,48 %, volume 'unbekannt'; bid 75,438 / ask 78,873 @14:04 CET (1.200.000 each); last = bid/ask midpoint -> quote-derived, not an executed trade. Venue continuity with stored record (Baader). Other venues: Frankfurt (verzoegert) 79,225 % 'heute, 07:00:22' CET (= 01:00:22 ET), 0 Nom., bid 77,770 / ask 80,170 @13:46 (50.000 each); Quotrix last 97,782 % dated 07.07.2026 (stale), bid 77,685 / ask 78,873 @14:05. Kursdatum 03.12.2026, Berechnungskurs 76,530 % (Berechnungszeitpunkt 04.12.2026), Stueckzinsen 4,545 %. Not labelled clean/dirty; treated as clean. as_of 2026-12-04 = venue print date = RUN_DATE (US/Eastern); premarket run (RUN_MODE postclose, ~09:10 ET, European venues open) -> per SKILL.md as_of = RUN_DATE => quote_kind 'intraday_indicative' (counts toward today's reading, never a 30-day baseline).",
+        "quote_kind": "intraday_indicative"
       }
     },
     {
@@ -45,10 +45,10 @@
       "note": "公司层无担保高收益债，本组规模最大 → 作为 L1 基准债",
       "is_l1_benchmark": true,
       "quote": {
-        "price": 77.38,
-        "as_of": "2026-12-03",
-        "source": "onvista https://www.onvista.de/anleihen/A4EUCN (HTTP 200); ISIN USU2069EAC40; fetched 2026-12-03 ~17:05 ET (~23:05 CET; postclose run, European venues closed at fetch time). Venue: Frankfurt (verzoegert) 77,380 % 'heute, 13:40:06' CET (= 07:40:06 ET 2026-12-03), change -0,190 / -0,24 %, 0 Nom.; Frankfurt bid/ask not shown on this fetch. Same print/timestamp as the record stored at the ~09:15 ET fetch: no later Frankfurt print on the page. 0 Nom. volume -> last print, not evidenced as an executed trade. Venue matches the prior stored record (Frankfurt). Other venues: Duesseldorf (Echtzeit) 77,390 % 'heute, 08:06:29' CET (= 02:06:29 ET), change +0,850 / +1,11 %, 0 Nom., bid/ask not shown; Quotrix (Echtzeit) last 84,444 % dated 11.11.2026 13:41:43 (stale), 10.000 Nom., bid 78,141 (20.000) / ask 84,099 (0) @16:20 CET, spread 5,958 / 7,08 %. Kursdatum 11.11.2026, Berechnungskurs 84,444 % (stale Quotrix-based; Berechnungszeitpunkt 03.12.2026), Stueckzinsen 1,815 %. Extraction note: spread cells for Frankfurt/Duesseldorf not unambiguously attributable on the page. Not labelled clean/dirty; treated as clean. as_of 2026-12-03 = venue print date = run date (US/Eastern); Postclose run (17:05 ET, European venues closed; as_of = day's last venue print) -> quote_kind 'close_clean'.",
-        "quote_kind": "close_clean"
+        "price": 76.23,
+        "as_of": "2026-12-04",
+        "source": "onvista https://www.onvista.de/anleihen/A4EUCN (HTTP 200); ISIN USU2069EAC40; fetched 2026-12-04 ~14:05 CET (~08:05 ET). Venue Frankfurt (verzoegert) 76,230 % 'heute, 13:40:06' CET (= 07:40:06 ET 2026-12-04), change -1,150 / -1,49 %, 0 Nom.; bid 76,920 @13:49 (50.000) / ask 81,660 @13:48 (size not shown), spread 4,740 / 5,80 %. Venue continuity with stored record (Frankfurt). Same clock time as 2026-12-03 print; change field references prior 77,380. Other venues: Duesseldorf (Echtzeit) 78,420 % 'heute, 08:00:12' CET (= 02:00:12 ET), 0 Nom., bid 76,190 / ask 81,000 @14:04; Quotrix last 84,444 % dated 11.11.2026 (stale), bid 76,188 / ask 80,991 @14:04. Kursdatum 11.11.2026, Berechnungskurs 84,444 % (stale Quotrix; Berechnungszeitpunkt 04.12.2026), Stueckzinsen 1,842 %. Not labelled clean/dirty; treated as clean. as_of 2026-12-04 = venue print date = RUN_DATE (US/Eastern); premarket run (RUN_MODE postclose, ~09:10 ET, European venues open) -> per SKILL.md as_of = RUN_DATE => quote_kind 'intraday_indicative' (counts toward today's reading, never a 30-day baseline). Caveat: Frankfurt clock time 13:40:06 identical to the stored 2026-12-03 print; read as 2026-12-04 because change -1,150 references prior 77,380 and Berechnungszeitpunkt is 04.12.2026.",
+        "quote_kind": "intraday_indicative"
       }
     },
     {
@@ -65,10 +65,10 @@
       "rating_cohort": "single_b",
       "note": "公司层无担保高收益债",
       "quote": {
-        "price": 78.71,
-        "as_of": "2026-12-03",
-        "source": "onvista https://www.onvista.de/anleihen/A4EEQ4 (HTTP 200); ISIN USU2069EAB66; fetched 2026-12-03 ~17:05 ET (~23:05 CET; postclose run, European venues closed at fetch time). Only venue Frankfurt (verzoegert) 78,710 % 'heute, 07:01:11' CET (= 01:01:11 ET 2026-12-03), change +0,105 / +0,13 %, 0 Nom.; bid/ask not shown on this fetch (an unlabelled '0,000 % / 0,00 %' cell in the bid/ask area, not attributed). Same print/timestamp as the record stored at the ~09:15 ET fetch: no later print. Single early-morning print; 0 Nom. volume -> last print, not evidenced as an executed trade. Kursdatum 02.12.2026, Berechnungskurs 78,605 % (Berechnungszeitpunkt 03.12.2026), Stueckzinsen 3,075 %. Not labelled clean/dirty; treated as clean. as_of 2026-12-03 = venue print date = run date (US/Eastern); Postclose run (17:05 ET, European venues closed; as_of = day's last venue print) -> quote_kind 'close_clean'.",
-        "quote_kind": "close_clean"
+        "price": 79.75,
+        "as_of": "2026-12-04",
+        "source": "onvista https://www.onvista.de/anleihen/A4EEQ4 (HTTP 200); ISIN USU2069EAB66; fetched 2026-12-04 ~14:05 CET (~08:05 ET). Only venue Frankfurt (verzoegert) 79,750 % 'heute, 07:00:22' CET (= 01:00:22 ET 2026-12-04), change +1,040 / +1,32 % (prior 78,710 = stored 2026-12-03 price), 0 Nom.; bid 78,675 / ask 83,675 @13:20:00 CET (20.000 each), spread 5,000 / 5,98 %. Venue continuity with stored record (Frankfurt). Kursdatum 03.12.2026, Berechnungskurs 78,710 % (Berechnungszeitpunkt 04.12.2026), Stueckzinsen 3,150 %. Not labelled clean/dirty; treated as clean. as_of 2026-12-04 = venue print date = RUN_DATE (US/Eastern); premarket run (RUN_MODE postclose, ~09:10 ET, European venues open) -> per SKILL.md as_of = RUN_DATE => quote_kind 'intraday_indicative' (counts toward today's reading, never a 30-day baseline).",
+        "quote_kind": "intraday_indicative"
       }
     },
     {
@@ -86,10 +86,10 @@
       "rating_cohort": "single_b",
       "note": "欧元计价，不与美债曲线比；只对 EUR HY 指数(BAMLHE00EHYIOAS)做相对比较",
       "quote": {
-        "price": 75.696,
-        "as_of": "2026-12-03",
-        "source": "onvista https://www.onvista.de/anleihen/A4EWUD (HTTP 200); ISIN XS3333139288; EUR; fetched 2026-12-03 ~17:05 ET (~23:05 CET; postclose run, European venues closed at fetch time). Venue: Baader Trading (Echtzeit) 75,696 % 'heute, 21:12:34' CET (= 15:12:34 ET 2026-12-03), change +0,365 / +0,48 %, volume 'unbekannt'; bid 74,149 / ask 77,242 @21:12 CET (1.000.000 each), spread 3,093 / 4,00 %. Last price equals the bid/ask midpoint ((74,149+77,242)/2 = 75,6955) at the same minute with volume 'unbekannt' -> quote-derived midpoint, not evidenced as an executed trade. Venue chosen for continuity with the prior stored record (Baader). Other venues: Stuttgart (Echtzeit) 73,898 % 'heute, 20:46:40' CET (= 14:46:40 ET), change +0,166 / +0,23 %, 0 Nom., bid/ask not shown; Frankfurt (verzoegert) 75,835 % dated 20.11.2026 07:13:33 (stale), 0 Nom., bid/ask not shown. Kursdatum 02.12.2026, Berechnungskurs 74,377 % (Berechnungszeitpunkt 03.12.2026), Stueckzinsen 4,038 %. Not labelled clean/dirty; treated as clean. as_of 2026-12-03 = venue print date = run date (US/Eastern); Postclose run (17:05 ET, European venues closed; as_of = day's last venue print) -> quote_kind 'close_clean'.",
-        "quote_kind": "close_clean"
+        "price": 74.213,
+        "as_of": "2026-12-04",
+        "source": "onvista https://www.onvista.de/anleihen/A4EWUD (HTTP 200); ISIN XS3333139288; EUR; fetched 2026-12-04 ~14:05 CET (~08:05 ET). Venue Baader Trading (Echtzeit) 74,213 % 'heute, 13:50:44' CET (= 07:50:44 ET 2026-12-04), change -1,558 / -2,06 %, volume 'unbekannt'; bid 71,710 / ask 76,715 @13:50 CET (1.000.000 each), spread 5,005 / 6,52 %; last = bid/ask midpoint -> quote-derived, not an executed trade. Venue continuity with stored record (Baader). Other venues: Stuttgart (Echtzeit) 71,530 % 'heute, 14:00:05' CET (= 08:00:05 ET), 0 Nom., bid 71,558 / ask 75,258 @14:01 (550.000 each); Frankfurt (verzoegert) last 75,835 % dated 20.11.2026 (stale), bid 71,700 / ask 76,705 @13:47. Kursdatum 03.12.2026, Berechnungskurs 74,377 % (Berechnungszeitpunkt 04.12.2026), Stueckzinsen 4,061 %. Not labelled clean/dirty; treated as clean.  EUR bond: absolute spread N/A. as_of 2026-12-04 = venue print date = RUN_DATE (US/Eastern); premarket run (RUN_MODE postclose, ~09:10 ET, European venues open) -> per SKILL.md as_of = RUN_DATE => quote_kind 'intraday_indicative' (counts toward today's reading, never a 30-day baseline).",
+        "quote_kind": "intraday_indicative"
       }
     },
     {
@@ -558,6 +558,34 @@
         "status": "repricing",
         "purpose": "Finance GPUs/infrastructure for CoreWeave's Meta compute contract (reported Dalton, Georgia site)",
         "source": "Launch: Bloomberg 2026-11-30 (Monday; earlier 2026-11-25 Bloomberg headline cited $4.5B) via tikr https://www.tikr.com/blog/coreweave-rises-5-on-cheaper-4-3-billion-loan-backed-by-its-meta-contract (HTTP 200) and coinpaper https://coinpaper.com/39688/core-weave-stock-forecast-can-cheaper-ai-financing-support-a-recovery (HTTP 200, 2026-12-01: 'Preliminary pricing places the loan's interest rate at 325 basis points above' SOFR); initial OID talk 98.50-99.00 (range; PitchBook/Quartz per search summaries, Quartz HTTP 403) -> initial_oid left null rather than choosing an end. Commitment deadline accelerated to noon ET 2026-12-03 after orders >$8B (Bloomberg via https://tldrdailynews.com/news/business/business/coreweave-accelerates-dollar43-billion-ai-loan-sale-after-orders-surpass-dollar8-billion-xh5ns4g78b, HTTP 200). Revision: Bloomberg 2026-12-03 'CoreWeave Lowers $4.3 Billion Loan Cost on Strong Investor Demand' https://www.bloomberg.com/news/articles/2026-12-03/coreweave-cuts-4-3-billion-loan-cost-as-orders-top-10-billion (HTTP 403, not read) via huggingnews https://huggingnews.com/us-markets/coreweave-cuts-borrowing-cost-on-43b-loan-after-orders-top-10b-2a726809 (HTTP 200): 'reducing the borrowing cost on its $4.3 billion loan by 25 basis points to SOFR plus 300 basis points'; orders 'over $10 billion, up from $8 billion the previous day'. final_spread_bp 300 is REVISED TALK (tightening, -25bp), NOT confirmed final/allocated as of ~17:05 ET; size/pricing/ratings reported as not final; no 8-K found. A search summary attributed a revised offer price of 98.75 to Bloomberg; not corroborated by any fetched page -> final_oid null, not filled. 'repricing' is the nearest enum (terms changed during marketing, here tightened); source wording 'lowers'/'cuts'. Deal not in asset file (distinct from the 2026-03 $8.5B Meta-backed facility and the 2026-08 DDTL 5.5). Secured, expected-IG loan; not CoreWeave unsecured debt."
+      },
+      {
+        "date": "2026-12-03",
+        "issuer": "ByteDance (Ceara data center project, Brazil)",
+        "instrument": "Project loan for data center; lenders BNP Paribas, Bank of China, Citigroup, ICBC, Santander",
+        "size_usd_mm": 1200,
+        "base_rate": null,
+        "initial_spread_bp": null,
+        "final_spread_bp": null,
+        "initial_oid": null,
+        "final_oid": null,
+        "status": "postponed",
+        "purpose": "Financing for ByteDance data center in Ceara, Brazil (construction reportedly continues)",
+        "source": "Bloomberg 2026-12-03 https://www.bloomberg.com/news/articles/2026-12-03/bytedance-s-brazil-data-center-push-hits-snag-after-us-crackdown (HTTP 403, not read) via Crypto Briefing 2026-12-03 https://cryptobriefing.com/banks-reassess-12b-bytedance-data-center-loan-amid-us-ai-chip-controls/ (HTTP 200): 'the debt financing process is stalled' after new US export-control licensing requirements for advanced AI chips in Brazil. Source word 'stalled'; 'postponed' is the nearest enum, not a cancellation. Pricing not disclosed -> null, not estimated. date = report date. Issuer is not a neocloud and not on the named issuer list; AI data center project financing. Not reflected in manual_flags.primary_deal_pulled_or_postponed (left null): stall is attributed to US AI-chip export-licence requirements, not to credit-market pricing, and the issuer is outside the monitored US-listed neocloud cohort — same treatment as the earlier postponed non-cohort records (Aolani 2026-11-17, Epoch 2026-11-16, STT GDC 2026-12-02)."
+      },
+      {
+        "date": "2026-12-04",
+        "issuer": "Zankore (Indonesian neocloud platform; jointly developed by Indosat Ooredoo Hutchison, Nokia and Nvidia)",
+        "instrument": "Senior term loan facility up to $3.1bn (signed September 2026); lenders Citigroup, ING, Natixis, UOB",
+        "size_usd_mm": 3100,
+        "base_rate": null,
+        "initial_spread_bp": null,
+        "final_spread_bp": null,
+        "initial_oid": null,
+        "final_oid": null,
+        "status": "postponed",
+        "purpose": "Fund Nvidia-powered GPU and cloud-computing infrastructure in Indonesia",
+        "source": "Reuters (Hong Kong, 2026-12-04) via Investing.com https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5066493 (HTTP 200, published 2026-12-04 03:33, updated 05:42): 'Loan syndication has stalled'; Zankore 'has yet to draw on the facility'; lenders asking whether chips can legally be shipped to and used in Indonesia under new US curbs. Source word 'stalled'; 'postponed' is the nearest enum, not a cancellation. Pricing not disclosed -> null, not estimated. date = Reuters report date; facility signed in September 2026 (signing date not stated). Issuer not on the named issuer list. Not reflected in manual_flags.primary_deal_pulled_or_postponed (left null): stall is attributed to US AI-chip export-licence requirements, not to credit-market pricing, and the issuer is outside the monitored US-listed neocloud cohort — same treatment as the earlier postponed non-cohort records (Aolani 2026-11-17, Epoch 2026-11-16, STT GDC 2026-12-02)."
       }
     ]
   },
