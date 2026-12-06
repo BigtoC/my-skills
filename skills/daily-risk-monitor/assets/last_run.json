@@ -6,15 +6,15 @@
     },
     "2": {
       "state": "🟢",
-      "notes": "SPX 12-04 收 7297.07 未创 252 日收盘新高（距 10-06 高点 −6.67%）→前提不成立；barchart 空壳×2 / stockcharts 405×2，比例本身未取得"
+      "notes": "SPX 12-04 收 7297.07 未创 252 日收盘新高（距 10-06 高点 −6.67%）→前提不成立；barchart JS 空壳×2 / stockcharts 405，比例本身未取得"
     },
     "3": {
       "state": "⚪️",
-      "notes": "Flow Show/ZeroHedge/x.com 两轮检索无 10-16 之后可核实读数（ft/reuters/BI/MW 检索工具不可达）；上次 7.4 @2026-10-16，滞后 7 周"
+      "notes": "Flow Show/ZeroHedge/Reuters/MW/BI/x.com 两轮检索无 10-16 之后可核实读数；上次 7.4 @2026-10-16，滞后 7 周"
     },
     "4": {
       "state": "🟡",
-      "notes": "VIX 18.46 < VIX3M 20.31 @12-03（FRED 同源同日），正价差 +1.85，VIX/VIX3M 0.909，距倒挂 <10%"
+      "notes": "VIX 18.46 < VIX3M 20.31 @12-03（FRED 同源同日，FRED 尚未更新 12-04），正价差 +1.85，VIX/VIX3M 0.909，距倒挂 <10%"
     },
     "5": {
       "state": "🟢",
@@ -22,11 +22,11 @@
     },
     "6": {
       "state": "🟢",
-      "notes": "SPX 未创新高→前提不成立；stockcharts $NYAD 405、mcoscillator 403、检索无同构造读数"
+      "notes": "SPX 未创新高→前提不成立；stockcharts $NYAD 405×2、检索无同构造读数"
     },
     "7": {
       "state": "⚪️",
-      "notes": "naaim.org 页面无读数（订阅制、公开延迟3个月）、ycharts 空壳、检索无 12 月读数；上次 72.9 @2026-11-13，滞后 3 周"
+      "notes": "naaim.org HTTP 200 无读数（订阅制、公开延迟3个月）、检索无当周读数；上次 72.9 @2026-11-13，滞后 3.3 周"
     },
     "8": {
       "state": "🟢",
@@ -38,7 +38,7 @@
     },
     "10": {
       "state": "⚪️",
-      "notes": "cboe 日页回 Equity 0.64/Total 0.91 但无交易日期（dt=12-04 同值、无法归属日期），检索无 12-04 读数；上次 0.47 @2026-12-03，滞后 2 天（0.3 周）"
+      "notes": "cboe 日页有 Equity 读数但无交易日期（dt=12-04 同值，无法归属），不用；上次 0.47 @2026-12-03，滞后 3 天（0.4 周）"
     },
     "11": {
       "state": "🟡",
@@ -50,31 +50,31 @@
     },
     "13": {
       "state": "🔴",
-      "notes": "IPO 金额 YTD $230.3B +532.8%；件数 124 −36.7% @12-05 Renaissance；最大单案 $81.3B 占 35.3%，剔除后 +309%（基数反推）仍触发"
+      "notes": "IPO 金额 YTD $230.3B +532.8%；件数 124 −36.7% @12-06 Renaissance；最大单案集中度本次未取得（上次 $81.3B 占 35.3% @12-05）"
     },
     "14": {
       "state": "🟢",
-      "notes": "BTC/ETH +0.0100%/8h（年化 10.95%），SOL −0.0079%/8h（年化 −8.68%），Hyperliquid（Binance 451）"
+      "notes": "BTC/ETH/SOL 均 +0.0100%/8h（年化 10.95%），Hyperliquid（Binance 451）"
     },
     "15": {
       "state": "⚪️",
-      "notes": "coinglass v4 API key missing/fapi 无 data/网页汇总格前端渲染/两轮检索无当日读数（TechFlow 12-01 转载 403 未核实）；上次 $48.7M（多 $27.8M/空 $20.9M）@2026-11-01，滞后 4.9 周"
+      "notes": "coinglass v4 API key missing/fapi 无 data/网页汇总格前端渲染/两轮检索无当日读数（TechFlow 转载 403 未核实）；上次 $48.7M（多 $27.8M/空 $20.9M）@2026-11-01，滞后 5 周"
     },
     "16": {
       "state": "🔴",
-      "notes": "CoinGecko 53.39% @12-05；24h +1.16%（相对）；7d −7.64%（相对，−4.42pt，基准 11-28 同源）>3% 触发"
+      "notes": "CoinGecko 52.84% @12-06；24h +1.79%（相对，上升）；7d −9.74%（相对，−5.70pt，基准 11-29 同源）>3% 触发"
     },
     "17": {
       "state": "🔴",
-      "notes": "稳定币 $241.11B @12-05，7d −$2.14B 净流出；14d −$2.36B；1d −$0.45B"
+      "notes": "稳定币 $240.73B @12-06，7d −$2.50B 净流出；14d −$2.82B；1d −$0.38B"
     },
     "18": {
       "state": "🟢",
-      "notes": "隐含跳空 SP500 −0.28% / XYZ100 −0.36%（对 12-04 实际收盘 --spx 7297.07/--ndx 26895.39）；--from-fred 版 SP500 对 12-03 收盘 −1.74%（滞后 2 日）；资金费率年化 +5.47% 基线"
+      "notes": "隐含跳空 SP500 −0.43% / XYZ100 −0.44%（对 12-04 实际收盘 --spx 7297.07/--ndx 26895.39）；--from-fred 版 SP500 对 12-03 收盘 −1.91%（滞后 3 天）；资金费率年化 +5.47% 基线"
     },
     "19": {
       "state": "🟢",
-      "notes": "SPX −1.47% = 0.84σ @12-04；BTC −1.49% = 0.37σ @12-05（未收盘8小时K线）；BTC 12-04 完整日 −14.03% = 3.46σ、12-03 −10.37% = 3.43σ（同公式补算，脚本口径外）"
+      "notes": "SPX −1.47% = 0.84σ @12-04；BTC +2.17% = 0.52σ @12-06（未收盘日K）"
     },
     "20": {
       "state": "🔴",
@@ -98,7 +98,7 @@
     },
     "25": {
       "state": "🟢",
-      "notes": "LEI 99.3 @2026-10（11-19 发布，下期约 12-18），6个月 +0.1%（官方未年化；折算年化约 +0.2%）> −4%"
+      "notes": "LEI 99.3 @2026-10（11-19 发布，下期 12-18），6个月 +0.1%（官方未年化；同窗口年化约 +0.2%）> −4%"
     },
     "26": {
       "state": "🟡",
@@ -110,7 +110,7 @@
     },
     "28": {
       "state": "⚪️",
-      "notes": "multpl.com curl exit 35 ×2（connection reset）+ web_fetch 503；上次 36.44 @2026-11-20，滞后 2.1 周（15 天）"
+      "notes": "multpl.com curl exit 35 ×2（connection reset）+ web_fetch 503；上次 36.44 @2026-11-20，滞后 2.3 周（16 天）"
     },
     "29": {
       "state": "🟡",
@@ -118,12 +118,12 @@
     },
     "30": {
       "state": "🔴",
-      "notes": "Margin Debt/GDP 4.39% @2026-10（路径① GuruFocus 索引标题，正文 403）；路径② 自算 4.38%（1,448.36B/33,056.2B）"
+      "notes": "Margin Debt/GDP 4.38% @2026-10（路径② 自算 1,448.36B/GDP 33,056.2B @2026-Q3）；路径① GuruFocus 403×3"
     }
   },
   "hard_thresholds": {
     "1": {
-      "notes": "FRED VIXCLS 12-01 19.26 / 12-02 18.38 / 12-03 18.46 → 未连 3 日 >25，距阈值 26%",
+      "notes": "FRED VIXCLS 12-01 19.26 / 12-02 18.38 / 12-03 18.46 → 未连 3 日 >25",
       "symbol": "❌",
       "name": "VIX 突破并站稳（>25 且连续 3 个交易日）"
     },
@@ -168,18 +168,10 @@
       "dma200_slope_positive": true
     }
   },
-  "date": "2026-12-05",
-  "updated_at": "2026-12-05 08:07:05+0000",
+  "date": "2026-12-06",
+  "updated_at": "2026-12-06 08:07:09+0000",
   "written_by": "snapshot.py",
   "history": [
-    {
-      "date": "2026-11-21",
-      "trigger_count": 0,
-      "unknown_count": 2,
-      "strategic_baseline_pct": 100,
-      "tactical_state": "🟡",
-      "above_200dma": false
-    },
     {
       "date": "2026-11-22",
       "trigger_count": 0,
@@ -278,6 +270,14 @@
     },
     {
       "date": "2026-12-05",
+      "trigger_count": 0,
+      "unknown_count": 2,
+      "strategic_baseline_pct": 100,
+      "tactical_state": "🟡",
+      "above_200dma": false
+    },
+    {
+      "date": "2026-12-06",
       "trigger_count": 0,
       "unknown_count": 2,
       "strategic_baseline_pct": 100,
