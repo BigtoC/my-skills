@@ -628,6 +628,34 @@
         "status": "postponed",
         "purpose": "Purchase NVIDIA AI chips for a Thailand data centre",
         "source": "Bloomberg 2026-11-25 via swissinfo https://www.swissinfo.ch/eng/billions-in-data-center-deals-grind-to-halt-after-chip-curbs/92440076 (HTTP 200, 2026-11-26): 'at least one fund decided not to participate'. Background (2026-09, Bloomberg via W.Media https://w.media/gmi-cloud-seeks-us-300-million-to-buy-ai-chips-for-thai-facility-hosted-by-stt-gdc/ , search snippet only): seeking US$300mm, yields 'in the low-teens' (yield talk, not a spread; not filled). LOW-CONFIDENCE ENUM FIT: source does not say postponed/pulled; 'postponed' is nearest enum. date = Bloomberg roundup date. Issuer is an Asian neocloud, not on the named US-listed issuer list."
+      },
+      {
+        "date": "2026-11-23",
+        "issuer": "Applied Digital Corp. (borrower: an indirect subsidiary, not named)",
+        "instrument": "Senior secured bridge facility structured as a $300mm delayed draw term loan, 364-day maturity, prepayable at any time without premium; led by an unnamed 'leading global financial institution'",
+        "size_usd_mm": 300,
+        "base_rate": "SOFR",
+        "initial_spread_bp": null,
+        "final_spread_bp": 300,
+        "initial_oid": null,
+        "final_oid": null,
+        "status": "priced",
+        "purpose": "Continued development and construction of Delta Forge 1 (AI Factory campus, Louisiana), backed by a long-term lease with an unnamed U.S. tier-one investment-grade hyperscaler",
+        "source": "Issuer 8-K https://www.sec.gov/Archives/edgar/data/1144879/000149315226054002/form8-k.htm (date of report 2026-11-23, filed 2026-11-24) and EX-99.2 https://www.sec.gov/Archives/edgar/data/1144879/000149315226054002/ex99-2.htm (release dated 2026-11-23): '$300 million delayed draw term loan', 'bearing interest at the Secured Overnight Financing Rate (\"SOFR\") plus 300 basis points', '364-day maturity'. Release says the bridge loan was closed; 'priced' is the nearest enum value, not the source word. Initial marketed spread not disclosed -> initial_spread_bp null (not estimated); OID/fees not disclosed -> null. date = date of report/release. Also flagged by GitHub ai-infra-debt-tracker as '2026-11-24' (filing date)."
+      },
+      {
+        "date": "2026-11-23",
+        "issuer": "Core Scientific, Inc.",
+        "instrument": "$1.125bn delayed-draw bridge credit agreement (initial $925mm draw 2026-11-23); Morgan Stanley Senior Funding admin/collateral agent; Goldman Sachs and TD Securities joint lead arrangers and bookrunners",
+        "size_usd_mm": 1125,
+        "base_rate": "SOFR",
+        "initial_spread_bp": null,
+        "final_spread_bp": 350,
+        "initial_oid": null,
+        "final_oid": null,
+        "status": "priced",
+        "purpose": "Fund eligible data center development expenditures for customer-contracted projects, including equipment purchases and power-related deposits (tenant not named in release)",
+        "source": "Issuer 8-K (adsh 0001839341-26-000033, filed 2026-11-30; primary doc core-20261123.htm) EX-99.1 https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/novemberfinancingfacilit.htm (release dated 2026-11-30): 'completed the closing of a $1.125 billion delayed-draw bridge credit agreement', 'initial $925 million draw was made on November 23, 2026', interest 'Secured Overnight Financing Rate' plus '350 basis points (3.50%)' (initially). Date uncertainty: 2026-11-23 (event date / initial draw) vs 2026-11-30 (release); date takes 2026-11-23. Maturity, OID/fees not disclosed -> null. Initial marketed spread not disclosed -> initial_spread_bp null (not estimated). Source word 'closing'; 'priced' is nearest enum value. Issuer is a data center operator/host, not on the dispatched named neocloud list."
       }
     ]
   },
