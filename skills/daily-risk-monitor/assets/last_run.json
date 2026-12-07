@@ -6,15 +6,15 @@
     },
     "2": {
       "state": "🟢",
-      "notes": "SPX 12-04 收 7297.07 未创 252 日收盘新高（距 10-06 高点 −6.67%）→前提不成立；barchart JS 空壳×2 / stockcharts 405，比例本身未取得"
+      "notes": "SPX 12-04 收 7297.07 未创 252 日收盘新高（距 10-06 高点 −6.67%）→前提不成立；barchart JS 空壳 / stockcharts 405 / 检索无当期，比例本身未取得"
     },
     "3": {
       "state": "⚪️",
-      "notes": "Flow Show/ZeroHedge/Reuters/MW/BI/x.com 两轮检索无 10-16 之后可核实读数；上次 7.4 @2026-10-16，滞后 7 周"
+      "notes": "Flow Show/Newsquawk/ZeroHedge/Mitrade/x.com 两轮检索无 10-16 之后可核实读数；上次 7.4 @2026-10-16，滞后 7 周"
     },
     "4": {
       "state": "🟡",
-      "notes": "VIX 18.46 < VIX3M 20.31 @12-03（FRED 同源同日，FRED 尚未更新 12-04），正价差 +1.85，VIX/VIX3M 0.909，距倒挂 <10%"
+      "notes": "VIX 18.46 < VIX3M 20.31 @12-03（FRED 同源同日，未更新 12-04），正价差 +1.85，VIX/VIX3M 0.909，距倒挂 <10%"
     },
     "5": {
       "state": "🟢",
@@ -22,11 +22,11 @@
     },
     "6": {
       "state": "🟢",
-      "notes": "SPX 未创新高→前提不成立；stockcharts $NYAD 405×2、检索无同构造读数"
+      "notes": "SPX 未创新高→前提不成立；stockcharts $NYAD 405、检索无同构造读数"
     },
     "7": {
       "state": "⚪️",
-      "notes": "naaim.org HTTP 200 无读数（订阅制、公开延迟3个月）、检索无当周读数；上次 72.9 @2026-11-13，滞后 3.3 周"
+      "notes": "naaim.org 无当期读数（公开延迟3个月）/ycharts 空页/检索无当周；上次 72.9 @2026-11-13，滞后 3.4 周"
     },
     "8": {
       "state": "🟢",
@@ -38,7 +38,7 @@
     },
     "10": {
       "state": "⚪️",
-      "notes": "cboe 日页有 Equity 读数但无交易日期（dt=12-04 同值，无法归属），不用；上次 0.47 @2026-12-03，滞后 3 天（0.4 周）"
+      "notes": "cboe 日页 Equity 0.64 无交易日期、带日期参数同值，不用；上次 0.47 @2026-12-03，滞后 4 天（0.6 周）"
     },
     "11": {
       "state": "🟡",
@@ -46,35 +46,35 @@
     },
     "12": {
       "state": "⚪️",
-      "notes": "GuruFocus 403、openinsider 503×2 无方向性观察；上次 0.23 @2026-07，滞后 18 周"
+      "notes": "GuruFocus 403、openinsider 限流/503 无方向性观察；上次 0.23 @2026-07，滞后 18 周"
     },
     "13": {
       "state": "🔴",
-      "notes": "IPO 金额 YTD $230.3B +532.8%；件数 124 −36.7% @12-06 Renaissance；最大单案集中度本次未取得（上次 $81.3B 占 35.3% @12-05）"
+      "notes": "IPO 金额 YTD $230.3B +532.8%（扣最大单案 $81.34B 后仍 +309.3%）；件数 124 −36.7% @12-07 Renaissance"
     },
     "14": {
       "state": "🟢",
-      "notes": "BTC/ETH/SOL 均 +0.0100%/8h（年化 10.95%），Hyperliquid（Binance 451）"
+      "notes": "BTC −0.0070% / ETH +0.0100% / SOL +0.0036% 每8h，Hyperliquid（Binance 451）"
     },
     "15": {
       "state": "⚪️",
-      "notes": "coinglass v4 API key missing/fapi 无 data/网页汇总格前端渲染/两轮检索无当日读数（TechFlow 转载 403 未核实）；上次 $48.7M（多 $27.8M/空 $20.9M）@2026-11-01，滞后 5 周"
+      "notes": "coinglass v4 API key missing/fapi 无 data/网页汇总格未渲染/两轮检索无当日读数；上次 $48.7M（多 $27.8M/空 $20.9M）@2026-11-01，滞后 5 周"
     },
     "16": {
       "state": "🔴",
-      "notes": "CoinGecko 52.84% @12-06；24h +1.79%（相对，上升）；7d −9.74%（相对，−5.70pt，基准 11-29 同源）>3% 触发"
+      "notes": "CoinGecko 55.14% @12-07；24h +6.65%（相对，上升）；7d −5.70%（相对，−3.33pt，基准 11-30 同源）>3% 触发"
     },
     "17": {
       "state": "🔴",
-      "notes": "稳定币 $240.73B @12-06，7d −$2.50B 净流出；14d −$2.82B；1d −$0.38B"
+      "notes": "稳定币 $240.78B @12-07，7d −$2.26B 净流出；14d −$2.71B；1d +$0.06B"
     },
     "18": {
       "state": "🟢",
-      "notes": "隐含跳空 SP500 −0.43% / XYZ100 −0.44%（对 12-04 实际收盘 --spx 7297.07/--ndx 26895.39）；--from-fred 版 SP500 对 12-03 收盘 −1.91%（滞后 3 天）；资金费率年化 +5.47% 基线"
+      "notes": "隐含跳空 SP500 −0.16% / XYZ100 −0.37%（对 12-04 实际收盘 --spx 7297.07/--ndx 26895.39）；--from-fred 版 SP500 对 12-03 收盘 −1.60%（滞后 4 天）；资金费率年化 +5.47%/+3.83%"
     },
     "19": {
       "state": "🟢",
-      "notes": "SPX −1.47% = 0.84σ @12-04；BTC +2.17% = 0.52σ @12-06（未收盘日K）"
+      "notes": "SPX −1.47% = 0.84σ @12-04；BTC +3.52% = 0.75σ @12-07（未收盘日K）"
     },
     "20": {
       "state": "🔴",
@@ -110,7 +110,7 @@
     },
     "28": {
       "state": "⚪️",
-      "notes": "multpl.com curl exit 35 ×2（connection reset）+ web_fetch 503；上次 36.44 @2026-11-20，滞后 2.3 周（16 天）"
+      "notes": "multpl.com curl exit 35 ×2 + web_fetch 503；上次 36.44 @2026-11-20，滞后 2.4 周（17 天）"
     },
     "29": {
       "state": "🟡",
@@ -118,7 +118,7 @@
     },
     "30": {
       "state": "🔴",
-      "notes": "Margin Debt/GDP 4.38% @2026-10（路径② 自算 1,448.36B/GDP 33,056.2B @2026-Q3）；路径① GuruFocus 403×3"
+      "notes": "Margin Debt/GDP 4.38% @2026-10（路径② 自算 1,448.36B/GDP 33,056.2B @2026-Q3）；路径① GuruFocus 403"
     }
   },
   "hard_thresholds": {
@@ -168,18 +168,10 @@
       "dma200_slope_positive": true
     }
   },
-  "date": "2026-12-06",
-  "updated_at": "2026-12-06 08:07:09+0000",
+  "date": "2026-12-07",
+  "updated_at": "2026-12-07 08:07:20+0000",
   "written_by": "snapshot.py",
   "history": [
-    {
-      "date": "2026-11-22",
-      "trigger_count": 0,
-      "unknown_count": 2,
-      "strategic_baseline_pct": 100,
-      "tactical_state": "🟡",
-      "above_200dma": false
-    },
     {
       "date": "2026-11-23",
       "trigger_count": 0,
@@ -278,6 +270,14 @@
     },
     {
       "date": "2026-12-06",
+      "trigger_count": 0,
+      "unknown_count": 2,
+      "strategic_baseline_pct": 100,
+      "tactical_state": "🟡",
+      "above_200dma": false
+    },
+    {
+      "date": "2026-12-07",
       "trigger_count": 0,
       "unknown_count": 2,
       "strategic_baseline_pct": 100,
