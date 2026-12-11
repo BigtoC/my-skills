@@ -107,9 +107,9 @@
       "note": "项目层 SPV，背后是 AWS 10-15 年租约 → L2 真正的主题指标。这条走阔才是论点崩坏",
       "is_l2_benchmark": true,
       "quote": {
-        "price": 98.58,
-        "as_of": "2026-12-09",
-        "source": "BondTerminal https://bondterminal.com/calculator/US09216NAA81 (HTTP 200, fetched 2026-12-11 ~08:35 UTC); 'Last close (9 Dec 2026): price 98.58, yield to worst 6.56%'; ISIN US09216NAA81, alternate ISIN USU0921NAA01; USD 2bn outstanding; amortizing in 8 installments from Aug 2027, callable from 15 Feb 2028 at 103.063. Price not labelled clean/dirty; treated as clean per TRACE convention (same treatment as stored record). as_of 2026-12-09 < RUN_DATE 2026-12-11 -> quote_kind 'close_clean'. Corroboration: Neuberger fund holding marks 98.02-98.36 as of 2026-12-09/10 (ycharts). NOT used: TradingView FINRA FAQ 'trade at 97.550%' (same fetch, no quote-date field; stale vs dated close).",
+        "price": 98.35,
+        "as_of": "2026-12-10",
+        "source": "BondTerminal https://bondterminal.com/calculator/US09216NAA81 (HTTP 200, fetched 2026-12-11 ~14:01 UTC); Last close (10 Dec 2026): price 98.35, yield to worst 6.63%; ISIN US09216NAA81",
         "quote_kind": "close_clean"
       }
     },
@@ -161,6 +161,20 @@
       "spread_bp 用基准利率(SOFR/UST)之上的点数；oid 是发行折价(面值100)。脚本按 SOFR 折算全包成本。"
     ],
     "deals": [
+    {
+      "date": "2026-12-08",
+      "issuer": "Applied Digital (APLD ComputeCo 4 LLC)",
+      "instrument": "8.500% Senior Secured Notes due 2031 (Rule 144A / Reg S)",
+      "size_usd_mm": 1490,
+      "base_rate": "FIXED",
+      "initial_spread_bp": null,
+      "final_spread_bp": null,
+      "initial_oid": null,
+      "final_oid": 95.607,
+      "status": "priced",
+      "purpose": "Fund 150 MW Delta Forge 1 data center in Boyce, Louisiana (leased to a Meta subsidiary under a 15-year, $7.5bn lease); repay $300mm secured bridge loan entered 2026-11-20; project accounts incl. debt service reserve; fees",
+      "source": "Issuer SEC 8-K ex99.1 dated 2026-12-08 via ValueWalk https://www.valuewalk.com/applied-digital-prices-1-49b-secured-notes-delta-forge-1/ and The Inference https://theinference.org/article/applied-digital-prices-1-49-billion-of-meta-leased-data-center-debt-at-8-5-a-year"
+    },
       {
         "date": "2026-08-10",
         "issuer": "CoreWeave",
