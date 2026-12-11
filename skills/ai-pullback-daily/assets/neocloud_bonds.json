@@ -24,9 +24,9 @@
       "rating_cohort": "single_b",
       "note": "公司层无担保高收益债",
       "quote": {
-        "price": 78.856,
-        "as_of": "2026-12-07",
-        "source": "onvista https://www.onvista.de/anleihen/A4EWUB (HTTP 200, 1st attempt); ISIN USU2069EAE06; fetched 2026-12-07 ~17:10 ET (~23:10 CET, European venues closed). Venue Baader Trading (Echtzeit) 78,856 % 'heute, 21:59:23' CET (= 15:59:23 ET 2026-12-07), change +1,400 / +1,81 % (implied prior 77,456 = stored 2026-12-04 Baader value), volume 'unbekannt'; bid 75,996 / ask 81,715 @21:59 CET (1.200.000 each), spread 5,719 / 7,00 %; value = bid/ask midpoint, quote-derived. Venue continuity with stored record (Baader). Other venues: Frankfurt (verzoegert) 77,635 % 'heute, 07:00:30' CET, change -1,590, 0 Nom., bid/ask not shown at fetch; Quotrix last 97,782 % dated 07.07.2026 (stale), bid 76,085 / ask 81,335 @20:29 (20.000 each). Kursdatum 04.12.2026, Berechnungskurs 75,058 % (Berechnungszeitpunkt 07.12.2026), Stueckzinsen 4,599 %. Not labelled clean/dirty; treated as clean. Latest print of the day on the stored venue (Baader closes 22:00 CET). Postclose run (~17:10 ET, European venues closed) -> quote_kind 'close_clean' (explicit).",
+        "price": 79.065,
+        "as_of": "2026-12-10",
+        "source": "Bondfish https://bondfish.com/en/bonds/USU2069EAE06 (HTTP 200, fetched 2026-12-11 ~08:34 UTC); ISIN USU2069EAE06; clean bid 78.88 / offer 79.25 'as of December 10, 2026'; price = bid/ask midpoint 79.065, quote-derived per stored-record precedent; page states data is end-of-previous-trading-day, not real-time. as_of 2026-12-10 < RUN_DATE 2026-12-11 -> quote_kind 'close_clean'. Cross-check: bondbyisin RegS 78.86 @ 10 Dec 2026; Atlantis RegS 78.86 @ 2026-12-10.",
         "quote_kind": "close_clean"
       }
     },
@@ -45,9 +45,9 @@
       "note": "公司层无担保高收益债，本组规模最大 → 作为 L1 基准债",
       "is_l1_benchmark": true,
       "quote": {
-        "price": 78.895,
-        "as_of": "2026-12-07",
-        "source": "onvista https://www.onvista.de/anleihen/A4EUCN (HTTP 200, 1st attempt); ISIN USU2069EAC40; fetched 2026-12-07 ~17:10 ET (~23:10 CET, European venues closed). Venue Frankfurt (verzoegert) 78,895 % 'heute, 16:20:07' CET (= 10:20:07 ET 2026-12-07), change +2,420 / +3,16 % (implied prior 76,475 = stored 2026-12-04 Frankfurt value), 0 Nom.; Frankfurt bid/ask not shown at fetch (cells blank/ambiguous). Venue continuity with stored record (Frankfurt). Other venues: Quotrix last 84,444 % dated 11.11.2026 (stale), bid 78,891 @18:45 (50.000) / ask 83,267 @18:45, spread 4,376 / 5,26 %; Duesseldorf (Echtzeit) 76,240 % 'heute, 08:09:59' CET, change -2,180, 0 Nom., bid/ask not shown. Kursdatum 11.11.2026, Berechnungskurs 84,444 % (stale Quotrix; Berechnungszeitpunkt 06.12.2026), Stueckzinsen 1,869 %. Not labelled clean/dirty; treated as clean. Latest print of the day on the stored venue. Postclose run (~17:10 ET, European venues closed) -> quote_kind 'close_clean' (explicit).",
+        "price": 80.125,
+        "as_of": "2026-12-10",
+        "source": "Bondfish https://bondfish.com/en/bonds/USU2069EAC40 (HTTP 200, fetched 2026-12-11 ~08:34 UTC); ISIN USU2069EAC40; L1 benchmark; clean bid 79.51 / offer 80.74 'as of December 10, 2026'; price = bid/ask midpoint 80.125, quote-derived per stored-record precedent; page states data is end-of-previous-trading-day, not real-time. as_of 2026-12-10 < RUN_DATE 2026-12-11 -> quote_kind 'close_clean'. CROSS-CHECK FLAG: bondbyisin RegS 78.19 @ 10 Dec 2026 and Atlantis RegS 78.64 both sit ~1.3-1.9pts below the bondfish bid; Whitehall distressed pricing had 78.62 @ 4 Dec 2026 close. Bondfish value is used as retrieved (explicit clean label, dated as_of); discrepancy is not resolved here.",
         "quote_kind": "close_clean"
       }
     },
@@ -65,9 +65,9 @@
       "rating_cohort": "single_b",
       "note": "公司层无担保高收益债",
       "quote": {
-        "price": 78.375,
-        "as_of": "2026-12-07",
-        "source": "onvista https://www.onvista.de/anleihen/A4EEQ4 (HTTP 200, 1st attempt); ISIN USU2069EAB66; fetched 2026-12-07 ~17:10 ET (~23:10 CET, European venues closed). Only venue Frankfurt (verzoegert) 78,375 % 'heute, 07:00:31' CET (= 01:00:31 ET 2026-12-07), change -1,375 / -1,72 % (implied prior 79,750 = stored 2026-12-04 value), 0 Nom., Vol. gesamt '-'; bid/ask not shown at fetch. No later print on this venue on 2026-12-07 (same print as the pre-market run's value; re-fetched today, not carried). Venue continuity with stored record (Frankfurt). Kursdatum 04.12.2026, Berechnungskurs 79,750 % (Berechnungszeitpunkt 06.12.2026), Stueckzinsen 3,200 %. Not labelled clean/dirty; treated as clean. Postclose run (~17:10 ET, European venues closed) -> quote_kind 'close_clean' (explicit).",
+        "price": 80.505,
+        "as_of": "2026-12-10",
+        "source": "Bondfish https://bondfish.com/en/bonds/USU2069EAB66 (HTTP 200, fetched 2026-12-11 ~08:34 UTC); ISIN USU2069EAB66; clean bid 80.38 / offer 80.63 'as of December 10, 2026'; price = bid/ask midpoint 80.505, quote-derived per stored-record precedent; page states data is end-of-previous-trading-day, not real-time. as_of 2026-12-10 < RUN_DATE 2026-12-11 -> quote_kind 'close_clean'. Cross-check: bondbyisin RegS 79.75 @ 10 Dec 2026; Atlantis RegS 79.75 @ 2026-12-10; BondTerminal 144A last close 80.54 @ 9 Dec 2026.",
         "quote_kind": "close_clean"
       }
     },
@@ -86,9 +86,9 @@
       "rating_cohort": "single_b",
       "note": "欧元计价，不与美债曲线比；只对 EUR HY 指数(BAMLHE00EHYIOAS)做相对比较",
       "quote": {
-        "price": 76.601,
-        "as_of": "2026-12-07",
-        "source": "onvista https://www.onvista.de/anleihen/A4EWUD (HTTP 200, 1st attempt); ISIN XS3333139288; EUR; fetched 2026-12-07 ~17:10 ET (~23:10 CET, European venues closed). Venue Baader Trading (Echtzeit) 76,601 % 'heute, 21:58:30' CET (= 15:58:30 ET 2026-12-07), change +2,415 / +3,26 % (implied prior 74,186 = stored 2026-12-04 Baader value), volume 'unbekannt'; bid 75,198 / ask 78,003 @21:58 CET (1.000.000 each), spread 2,805 / 3,60 %; value = bid/ask midpoint, quote-derived. Venue continuity with stored record (Baader). Other venues: Stuttgart (Echtzeit) 72,239 % 'heute, 14:03:04' CET, change +0,187, 0 Nom., bid/ask not shown at fetch; Frankfurt (verzoegert) 75,835 % dated 20.11.2026 07:13:33 (stale). Kursdatum 04.12.2026, Berechnungskurs 74,377 %, Stueckzinsen 4,085 %. Not labelled clean/dirty; treated as clean. EUR bond: absolute spread N/A. Latest print of the day on the stored venue. Postclose run (~17:10 ET, European venues closed) -> quote_kind 'close_clean' (explicit).",
+        "price": 76.05,
+        "as_of": "2026-12-10",
+        "source": "Bondfish https://bondfish.com/en/bonds/XS3333139288 (HTTP 200, fetched 2026-12-11 ~08:34 UTC); ISIN XS3333139288; EUR; clean bid 75.30 / offer 76.80 'as of December 10, 2026'; price = bid/ask midpoint 76.05, quote-derived per stored-record precedent; page states data is end-of-previous-trading-day, not real-time. as_of 2026-12-10 < RUN_DATE 2026-12-11 -> quote_kind 'close_clean'. Cross-check: bondbyisin 75.32-75.56 range in snippets; Atlantis RegS 75.15 @ 2026-12-03 with an explicit note that clean-vs-dirty basis was not independently established for that observation (not used as primary).",
         "quote_kind": "close_clean"
       }
     },
@@ -107,9 +107,9 @@
       "note": "项目层 SPV，背后是 AWS 10-15 年租约 → L2 真正的主题指标。这条走阔才是论点崩坏",
       "is_l2_benchmark": true,
       "quote": {
-        "price": 97.797,
-        "as_of": "2026-11-18",
-        "source": "TradingView https://www.tradingview.com/symbols/FINRA-BLPG6304798/ (HTTP 200); Black Pearl Compute LLC 6.125% 15-FEB-2031 RegS, symbol FINRA:BLPG6304798; FAQ text 'trade at 97.797%' of face; coupon shown 6.13% 'Fixed'; yield not shown (locked); 'No trades' shown twice in header; NO quote-date/time field on page. Fetched 2026-11-18 ~17:05 ET. Stored value 97.671 (read on this page 2026-11-18 ~09:10 ET) -> page now 97.797, i.e. CHANGED; as_of 2026-11-18 INFERRED from the change between two same-day fetches, not page-shown. No clean/dirty label, treated as clean (TRACE convention).",
+        "price": 98.58,
+        "as_of": "2026-12-09",
+        "source": "BondTerminal https://bondterminal.com/calculator/US09216NAA81 (HTTP 200, fetched 2026-12-11 ~08:35 UTC); 'Last close (9 Dec 2026): price 98.58, yield to worst 6.56%'; ISIN US09216NAA81, alternate ISIN USU0921NAA01; USD 2bn outstanding; amortizing in 8 installments from Aug 2027, callable from 15 Feb 2028 at 103.063. Price not labelled clean/dirty; treated as clean per TRACE convention (same treatment as stored record). as_of 2026-12-09 < RUN_DATE 2026-12-11 -> quote_kind 'close_clean'. Corroboration: Neuberger fund holding marks 98.02-98.36 as of 2026-12-09/10 (ycharts). NOT used: TradingView FINRA FAQ 'trade at 97.550%' (same fetch, no quote-date field; stale vs dated close).",
         "quote_kind": "close_clean"
       }
     },
@@ -656,6 +656,20 @@
         "status": "priced",
         "purpose": "Fund eligible data center development expenditures for customer-contracted projects, including equipment purchases and power-related deposits (tenant not named in release)",
         "source": "Issuer 8-K (adsh 0001839341-26-000033, filed 2026-11-30; primary doc core-20261123.htm) EX-99.1 https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/novemberfinancingfacilit.htm (release dated 2026-11-30): 'completed the closing of a $1.125 billion delayed-draw bridge credit agreement', 'initial $925 million draw was made on November 23, 2026', interest 'Secured Overnight Financing Rate' plus '350 basis points (3.50%)' (initially). Date uncertainty: 2026-11-23 (event date / initial draw) vs 2026-11-30 (release); date takes 2026-11-23. Maturity, OID/fees not disclosed -> null. Initial marketed spread not disclosed -> initial_spread_bp null (not estimated). Source word 'closing'; 'priced' is nearest enum value. Issuer is a data center operator/host, not on the dispatched named neocloud list."
+      },
+      {
+        "base_rate": "SOFR",
+        "date": "2026-12-03",
+        "final_oid": null,
+        "final_spread_bp": 190,
+        "initial_oid": null,
+        "initial_spread_bp": null,
+        "instrument": "CMBS backed by Amazon-leased Northern Virginia data center building (top class)",
+        "issuer": "Blue Owl",
+        "purpose": "Finance/refinance Amazon-leased data center building; first data-center ABS/CMBS to price in at least four weeks",
+        "size_usd_mm": 400,
+        "source": "Force10 Partners AI datacenter briefing, Dec 6 2026 update https://www.force10partners.com/f10_ai_datacenter_briefing_book/ (citing Bloomberg; Debt Serious deal recap; CREFC): 'Blue Owl's CMBS on an Amazon-leased Northern Virginia building priced Dec. 3, cut from $513M marketed; the top class priced at SOFR + 190.' Marketed size $513M cut to $400M priced; final_spread_bp 190 is the top class only; initial spread talk and OID not disclosed -> null, not estimated. Issuer entity name beyond 'Blue Owl' not stated in source.",
+        "status": "priced"
       }
     ]
   },
