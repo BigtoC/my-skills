@@ -24,9 +24,9 @@
       "rating_cohort": "single_b",
       "note": "公司层无担保高收益债",
       "quote": {
-        "price": 79.065,
-        "as_of": "2026-12-10",
-        "source": "Bondfish https://bondfish.com/en/bonds/USU2069EAE06 (HTTP 200, fetched 2026-12-11 ~08:34 UTC); ISIN USU2069EAE06; clean bid 78.88 / offer 79.25 'as of December 10, 2026'; price = bid/ask midpoint 79.065, quote-derived per stored-record precedent; page states data is end-of-previous-trading-day, not real-time. as_of 2026-12-10 < RUN_DATE 2026-12-11 -> quote_kind 'close_clean'. Cross-check: bondbyisin RegS 78.86 @ 10 Dec 2026; Atlantis RegS 78.86 @ 2026-12-10.",
+        "price": 77.56,
+        "as_of": "2026-12-11",
+        "source": "Kilambi/FINRA TRACE https://news.kilambi.com/leverage/bond-watch/ : 144A line CUSIP U2069EAE0 (=stored ISIN USU2069EAE06) last print 77.56 on 11 Dec 2026, 9 trades; registered line 21873SAK4 77.50 (90 trades), its detail page last trade 77.88 11 Dec 15:31 ET https://news.kilambi.com/leverage/bond/21873sak4/ . Bondfish as_of 2026-12-11 bid/offer blank.",
         "quote_kind": "close_clean"
       }
     },
@@ -45,9 +45,9 @@
       "note": "公司层无担保高收益债，本组规模最大 → 作为 L1 基准债",
       "is_l1_benchmark": true,
       "quote": {
-        "price": 80.125,
-        "as_of": "2026-12-10",
-        "source": "Bondfish https://bondfish.com/en/bonds/USU2069EAC40 (HTTP 200, fetched 2026-12-11 ~08:34 UTC); ISIN USU2069EAC40; L1 benchmark; clean bid 79.51 / offer 80.74 'as of December 10, 2026'; price = bid/ask midpoint 80.125, quote-derived per stored-record precedent; page states data is end-of-previous-trading-day, not real-time. as_of 2026-12-10 < RUN_DATE 2026-12-11 -> quote_kind 'close_clean'. CROSS-CHECK FLAG: bondbyisin RegS 78.19 @ 10 Dec 2026 and Atlantis RegS 78.64 both sit ~1.3-1.9pts below the bondfish bid; Whitehall distressed pricing had 78.62 @ 4 Dec 2026 close. Bondfish value is used as retrieved (explicit clean label, dated as_of); discrepancy is not resolved here.",
+        "price": 80.67,
+        "as_of": "2026-12-11",
+        "source": "Kilambi/FINRA TRACE https://news.kilambi.com/leverage/bond-watch/ : 144A line CUSIP U2069EAC4 (=stored ISIN USU2069EAC40) last print 80.67 on 11 Dec 2026, 25 trades. Bondfish same ISIN page as_of 2026-12-11 but bid/offer blank. CROSS-CHECK FLAG: registered line 21873SAG3 last print 78.75 same day (177 trades), ~1.9pts below; discrepancy not resolved here, ISIN-matched line used.",
         "quote_kind": "close_clean"
       }
     },
@@ -65,9 +65,9 @@
       "rating_cohort": "single_b",
       "note": "公司层无担保高收益债",
       "quote": {
-        "price": 80.505,
-        "as_of": "2026-12-10",
-        "source": "Bondfish https://bondfish.com/en/bonds/USU2069EAB66 (HTTP 200, fetched 2026-12-11 ~08:34 UTC); ISIN USU2069EAB66; clean bid 80.38 / offer 80.63 'as of December 10, 2026'; price = bid/ask midpoint 80.505, quote-derived per stored-record precedent; page states data is end-of-previous-trading-day, not real-time. as_of 2026-12-10 < RUN_DATE 2026-12-11 -> quote_kind 'close_clean'. Cross-check: bondbyisin RegS 79.75 @ 10 Dec 2026; Atlantis RegS 79.75 @ 2026-12-10; BondTerminal 144A last close 80.54 @ 9 Dec 2026.",
+        "price": 79.375,
+        "as_of": "2026-12-11",
+        "source": "Bondfish https://bondfish.com/en/bonds/USU2069EAB66 clean bid 79.25 / offer 79.50 as of December 11, 2026; price=midpoint 79.375 per stored precedent; page states end-of-previous-trading-day data. Cross-check Kilambi TRACE 144A U2069EAB6 last print 79.00 and registered 21873SAC2 78.69 on 11 Dec, below Bondfish bid; not resolved.",
         "quote_kind": "close_clean"
       }
     },
@@ -86,9 +86,9 @@
       "rating_cohort": "single_b",
       "note": "欧元计价，不与美债曲线比；只对 EUR HY 指数(BAMLHE00EHYIOAS)做相对比较",
       "quote": {
-        "price": 76.05,
-        "as_of": "2026-12-10",
-        "source": "Bondfish https://bondfish.com/en/bonds/XS3333139288 (HTTP 200, fetched 2026-12-11 ~08:34 UTC); ISIN XS3333139288; EUR; clean bid 75.30 / offer 76.80 'as of December 10, 2026'; price = bid/ask midpoint 76.05, quote-derived per stored-record precedent; page states data is end-of-previous-trading-day, not real-time. as_of 2026-12-10 < RUN_DATE 2026-12-11 -> quote_kind 'close_clean'. Cross-check: bondbyisin 75.32-75.56 range in snippets; Atlantis RegS 75.15 @ 2026-12-03 with an explicit note that clean-vs-dirty basis was not independently established for that observation (not used as primary).",
+        "price": 75.71,
+        "as_of": "2026-12-11",
+        "source": "Bondfish https://bondfish.com/en/bonds/XS3333139288 EUR clean bid 75.00 / offer 76.42 as of December 11, 2026; price=midpoint 75.71 per stored precedent. EUR bond: absolute spread N/A per contract, relative EUR HY only.",
         "quote_kind": "close_clean"
       }
     },
@@ -109,7 +109,7 @@
       "quote": {
         "price": 98.35,
         "as_of": "2026-12-10",
-        "source": "BondTerminal https://bondterminal.com/calculator/US09216NAA81 (HTTP 200, fetched 2026-12-11 ~14:01 UTC); Last close (10 Dec 2026): price 98.35, yield to worst 6.63%; ISIN US09216NAA81",
+        "source": "BondTerminal https://bondterminal.com/calculator/US09216NAA81 last close (10 Dec 2026) 98.35, YTW 6.63% — identical to stored quote; BondTerminal AI infra index also 10 Dec close. No 2026-12-11 print found in search; do not re-date to 12-11.",
         "quote_kind": "close_clean"
       }
     },
@@ -127,9 +127,9 @@
       "rating_cohort": null,
       "note": "转债：利差被期权价值污染，不可直读为纯信用利差 → 仅参考，不参与任何判定",
       "quote": {
-        "price": 45.0,
-        "as_of": "2026-11-16",
-        "source": "REFERENCE ONLY (convert). TradingView https://www.tradingview.com/symbols/NASDAQ-IREN/bonds/ (HTTP 200); row US46270CAL3 'IREN Limited 1.0% 01-DEC-2033 144A', coupon 1.000%, maturity 2033-12-01, outstanding 3 B USD, Price % 45.00%, YTW '—'; no quote-date field. Fetched 2026-11-18 ~17:05 ET. Value UNCHANGED vs stored 45.0 (fetched 2026-11-17 ~17:30 ET); as_of kept at the stored INFERRED lower bound 2026-11-16 (could be later); no new print evidenced. No clean/dirty label.",
+        "price": 40.48,
+        "as_of": "2026-12-11",
+        "source": "REFERENCE ONLY (convert, not for spread判定). Kilambi TRACE CUSIP 46270CAL3 last print 40.48 on 11 Dec 2026, 47 trades. Clean/dirty label not stated by source.",
         "quote_kind": "close_clean"
       }
     },
@@ -161,20 +161,34 @@
       "spread_bp 用基准利率(SOFR/UST)之上的点数；oid 是发行折价(面值100)。脚本按 SOFR 折算全包成本。"
     ],
     "deals": [
-    {
-      "date": "2026-12-08",
-      "issuer": "Applied Digital (APLD ComputeCo 4 LLC)",
-      "instrument": "8.500% Senior Secured Notes due 2031 (Rule 144A / Reg S)",
-      "size_usd_mm": 1490,
-      "base_rate": "FIXED",
-      "initial_spread_bp": null,
-      "final_spread_bp": null,
-      "initial_oid": null,
-      "final_oid": 95.607,
-      "status": "priced",
-      "purpose": "Fund 150 MW Delta Forge 1 data center in Boyce, Louisiana (leased to a Meta subsidiary under a 15-year, $7.5bn lease); repay $300mm secured bridge loan entered 2026-11-20; project accounts incl. debt service reserve; fees",
-      "source": "Issuer SEC 8-K ex99.1 dated 2026-12-08 via ValueWalk https://www.valuewalk.com/applied-digital-prices-1-49b-secured-notes-delta-forge-1/ and The Inference https://theinference.org/article/applied-digital-prices-1-49-billion-of-meta-leased-data-center-debt-at-8-5-a-year"
-    },
+      {
+        "date": "2026-12-10",
+        "issuer": "Nscale (Monarch Compute Campus, West Virginia; Anthropic capacity)",
+        "instrument": "Project financing for Monarch Compute Campus (not yet closed; bridge/project debt sought, terms undisclosed)",
+        "size_usd_mm": null,
+        "base_rate": null,
+        "initial_spread_bp": null,
+        "final_spread_bp": null,
+        "initial_oid": null,
+        "final_oid": null,
+        "status": "postponed",
+        "purpose": "Finance West Virginia data center campus serving Anthropic (up to $45B compute commitment reported)",
+        "source": "Morningstar/Dow Jones 2026-12-09 https://www.morningstar.com/news/dow-jones/2026120910761/nscale-pauses-anthropic-data-center-project-amid-cash-crunch ; WSJ via Morningstar 2026-12-10: market conditions holding up closing of financing, resume targeted Q1 2027; TechCrunch 2026-12-10 https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/ . Source wording 'paused/on hold, financing not yet secured'; 'postponed' is nearest enum, not a marketed bond pulled. Pricing terms undisclosed -> null."
+      },
+      {
+        "date": "2026-12-08",
+        "issuer": "Applied Digital (APLD ComputeCo 4 LLC)",
+        "instrument": "8.500% Senior Secured Notes due 2031 (Rule 144A / Reg S)",
+        "size_usd_mm": 1490,
+        "base_rate": "FIXED",
+        "initial_spread_bp": null,
+        "final_spread_bp": null,
+        "initial_oid": null,
+        "final_oid": 95.607,
+        "status": "priced",
+        "purpose": "Fund 150 MW Delta Forge 1 data center in Boyce, Louisiana (leased to a Meta subsidiary under a 15-year, $7.5bn lease); repay $300mm secured bridge loan entered 2026-11-20; project accounts incl. debt service reserve; fees",
+        "source": "Issuer SEC 8-K ex99.1 dated 2026-12-08 via ValueWalk https://www.valuewalk.com/applied-digital-prices-1-49b-secured-notes-delta-forge-1/ and The Inference https://theinference.org/article/applied-digital-prices-1-49-billion-of-meta-leased-data-center-debt-at-8-5-a-year"
+      },
       {
         "date": "2026-08-10",
         "issuer": "CoreWeave",
