@@ -26,8 +26,8 @@
       "quote": {
         "price": 77.82,
         "as_of": "2026-12-14",
-        "source": "https://news.kilambi.com/leverage/bond-watch/ : 144A line CUSIP U2069EAE0 (=ISIN USU2069EAE06) last print 77.82 on 14 Dec 2026, 8 trades, page crawled 2026-12-14 13:58 UTC (~08:58 ET premarket). Cross-check registered line 21873SAK4 77.50 on 11 Dec 2026 (90 trades in earlier crawl / 67 in live crawl); its detail page last trade 77.88 11 Dec 15:31 ET https://news.kilambi.com/leverage/bond/21873sak4/ . ISIN-matched 144A line used, per stored precedent.",
-        "quote_kind": "intraday_indicative"
+        "source": "https://news.kilambi.com/leverage/bond-watch/ : 144A line CUSIP U2069EAE0 (=ISIN USU2069EAE06) last print 77.82 on 14 Dec 2026, 8 trades, page re-crawled 2026-12-14 22:00 UTC (17:00 ET, after close; same print as premarket crawl, no later print) -> close_clean. Cross-check registered line 21873SAK4 77.50 on 11 Dec 2026. ISIN-matched 144A line used, per stored precedent.",
+        "quote_kind": "close_clean"
       }
     },
     {
