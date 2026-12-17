@@ -26,7 +26,7 @@
       "quote": {
         "price": 76.49,
         "as_of": "2026-12-15",
-        "source": "https://news.kilambi.com/leverage/bond-watch/ : 144A line CUSIP U2069EAE0 last print 76.49 on 15 Dec 2026, 27 trades; NO Dec16 print on 144A line -> close_clean, as_of stays 2026-12-15 (do not relabel as Dec16). NOTE discrepancy: stored quote was 76.39 @2026-12-15 from same page; page now shows 76.49 for Dec15 (27 trades both). Cross-check registered 21873SAK4 77.23 on 16 Dec 2026, 80 trades (different line, not chosen per 144A precedent; parent may override). TRACE print, clean/dirty label not stated, treated as clean per stored precedent.",
+        "source": "https://news.kilambi.com/leverage/bond-watch/ : 144A line CUSIP U2069EAE0 last print 76.49 on 15 Dec 2026, 27 trades; page crawled 2026-12-17 14:05 UTC shows NO Dec 16 or Dec 17 print on the 144A line, so as_of stays 2026-12-15 (do not relabel). TRACE print, clean/dirty label not stated, treated as clean per stored precedent. Unchanged from stored 76.49 @2026-12-15.",
         "quote_kind": "close_clean"
       }
     },
@@ -47,7 +47,7 @@
       "quote": {
         "price": 77.85,
         "as_of": "2026-12-16",
-        "source": "https://news.kilambi.com/leverage/bond-watch/ : 144A line CUSIP U2069EAC4 last print 77.85 on 16 Dec 2026, 22 trades -> close_clean (postclose run). L1 benchmark. TRACE print, clean/dirty label not stated, treated as clean per stored precedent. Cross-check registered 21873SAG3 79.12 on 16 Dec 2026, 120 trades (discrepancy vs 144A line unresolved; 144A chosen per stored precedent). Prior stored 77.18 @2026-12-15.",
+        "source": "https://news.kilambi.com/leverage/bond-watch/ : 144A line CUSIP U2069EAC4 last print 77.85 on 16 Dec 2026, 22 trades; no Dec 17 print as of page crawl 2026-12-17 14:05 UTC. TRACE print, clean/dirty label not stated, treated as clean per stored precedent. Unchanged from stored 77.85 @2026-12-16. L1 benchmark.",
         "quote_kind": "close_clean"
       }
     },
@@ -67,7 +67,7 @@
       "quote": {
         "price": 78.05,
         "as_of": "2026-12-16",
-        "source": "https://news.kilambi.com/leverage/bond-watch/ : 144A line CUSIP U2069EAB6 last print 78.05 on 16 Dec 2026, 16 trades -> close_clean. TRACE print, clean/dirty label not stated, treated as clean per stored precedent. Cross-check registered 21873SAC2 78.62 on 16 Dec 2026, 78 trades; Bondfish https://bondfish.com/en/bonds/USU2069EAB66 still as of Dec 15 (bid 77.50/offer 77.75), no Dec16 update, so Kilambi Dec16 print used instead of stored Bondfish-midpoint precedent. Prior stored 77.625 @2026-12-15.",
+        "source": "https://news.kilambi.com/leverage/bond-watch/ : 144A line CUSIP U2069EAB6 last print 78.05 on 16 Dec 2026, 16 trades; no Dec 17 print as of page crawl 2026-12-17 14:05 UTC. TRACE print, clean/dirty label not stated, treated as clean per stored precedent. Unchanged from stored 78.05 @2026-12-16.",
         "quote_kind": "close_clean"
       }
     },
@@ -86,9 +86,9 @@
       "rating_cohort": "single_b",
       "note": "欧元计价，不与美债曲线比；只对 EUR HY 指数(BAMLHE00EHYIOAS)做相对比较",
       "quote": {
-        "price": 74.1,
-        "as_of": "2026-12-15",
-        "source": "Bondfish https://bondfish.com/en/bonds/XS3333139288 EUR clean bid 73.35 / offer 74.85 as of December 15, 2026; price=midpoint 74.10 per stored precedent -> close_clean. No Dec16 update found (page crawled 2026-12-16 22:00 UTC still shows Dec15); as_of stays 2026-12-15, unchanged from stored. EUR bond: absolute spread N/A per contract, relative EUR HY only.",
+        "price": 74.0,
+        "as_of": "2026-12-16",
+        "source": "Bondfish https://bondfish.com/en/bonds/XS3333139288 : EUR clean bid 73.25 / offer 74.75 as of December 16, 2026; price=midpoint 74.00 per stored precedent -> close_clean (as_of < 2026-12-17). Page crawled 2026-12-17 14:05 UTC; no Dec 17 quote shown. Prior stored 74.10 mid @2026-12-15. EUR bond: absolute spread N/A per contract, relative EUR HY only.",
         "quote_kind": "close_clean"
       }
     },
@@ -107,9 +107,9 @@
       "note": "项目层 SPV，背后是 AWS 10-15 年租约 → L2 真正的主题指标。这条走阔才是论点崩坏",
       "is_l2_benchmark": true,
       "quote": {
-        "price": 98.53,
-        "as_of": "2026-12-15",
-        "source": "BondTerminal https://bondterminal.com/calculator/US09216NAA81 last close (15 Dec 2026) 98.53, yield to worst 6.58%, page crawled 2026-12-16 22:00 UTC; no Dec16 close published yet -> close_clean, as_of stays 2026-12-15, unchanged from stored. ISIN US09216NAA81, alternate USU0921NAA01, CUSIP 09216NAA8. L2 benchmark. Kilambi page does not list this CUSIP.",
+        "price": 98.41,
+        "as_of": "2026-12-16",
+        "source": "BondTerminal https://bondterminal.com/calculator/US09216NAA81 : last close (16 Dec 2026) price 98.41, yield to worst 6.62%, page crawled 2026-12-17 14:05 UTC; no Dec 17 close. Clean/dirty not explicitly labelled in page text; treated as clean per stored precedent. ISIN US09216NAA81, alternate USU0921NAA01, CUSIP 09216NAA8. L2 benchmark. Prior stored 98.53 @2026-12-15.",
         "quote_kind": "close_clean"
       }
     },
@@ -129,7 +129,7 @@
       "quote": {
         "price": 38.57,
         "as_of": "2026-12-16",
-        "source": "https://news.kilambi.com/leverage/bond-watch/ : REFERENCE ONLY (convert, not for spread判定). CUSIP 46270CAL3 last print 38.57 on 16 Dec 2026, 29 trades -> close_clean. Clean/dirty label not stated; TRACE print treated as clean per stored precedent. Prior stored 38.88 @2026-12-15.",
+        "source": "https://news.kilambi.com/leverage/bond-watch/ : REFERENCE ONLY (convert, not for spread判定). CUSIP 46270CAL3 last print 38.57 on 16 Dec 2026, 29 trades; no Dec 17 print as of page crawl 2026-12-17 14:05 UTC. Clean/dirty label not stated; TRACE print treated as clean per stored precedent. Unchanged from stored 38.57 @2026-12-16.",
         "quote_kind": "close_clean"
       }
     },
@@ -149,7 +149,7 @@
       "quote": {
         "price": 43.67,
         "as_of": "2026-12-16",
-        "source": "REFERENCE ONLY (convert). https://news.kilambi.com/leverage/bond-watch/ CUSIP 46270CAF6 last print 43.67 on 16 Dec 2026, 11 trades -> close_clean. Cross-check Bondfish https://bondfish.com/en/bonds/US46270CAF68 clean bid/offer 43.60/43.60 as of December 15, 2026 (no Dec16 update); Kilambi Dec16 print used. Zero coupon, clean=full. Prior stored 43.60 @2026-12-15.",
+        "source": "REFERENCE ONLY (convert). https://news.kilambi.com/leverage/bond-watch/ CUSIP 46270CAF6 last print 43.67 on 16 Dec 2026, 11 trades; no Dec 17 print as of page crawl 2026-12-17 14:05 UTC. Zero coupon, clean=full. Unchanged from stored 43.67 @2026-12-16.",
         "quote_kind": "close_clean"
       }
     }
@@ -161,6 +161,20 @@
       "spread_bp 用基准利率(SOFR/UST)之上的点数；oid 是发行折价(面值100)。脚本按 SOFR 折算全包成本。"
     ],
     "deals": [
+      {
+        "base_rate": "FIXED",
+        "date": "2026-12-16",
+        "final_oid": 97.5,
+        "final_spread_bp": null,
+        "initial_oid": 97.5,
+        "initial_spread_bp": null,
+        "instrument": "10.250% Senior Secured Notes due 2031 (Rule 144A / Reg S); interest cost shared: TeraWulf bears 8.5625%, Anthropic (tenant) bears 1.6875% of the 10.250% coupon per 2026-12-16 letter agreement; expected close 2026-12-28",
+        "issuer": "TeraWulf Inc. (subsidiary Raylan Finance LLC)",
+        "purpose": "Finance a portion of construction/development cost of Justified Data Campus, Hawesville, Kentucky (three data center buildings under 20-year lease with Anthropic); equity portion funded at closing from existing capital",
+        "size_usd_mm": 5250,
+        "source": "Issuer 8-K ex-99.1 pricing release 2026-12-16 https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-079803/tectonic-exx991pressreleas.htm : priced $5.25bn 10.250% senior secured notes due 2031 at issue price 97.500%; launched 2026-12-14 at same $5.25bn size. Initial terms: IPTs reported as 10.25% coupon at 97.50, price talk 'the number' (CreditFlow HY calendar summary https://creditflowresearch.com/post-138057 ), so initial_oid=97.5 equals final; separate Bloomberg-sourced reports at launch put initial yield talk near 11% (yield, not spread/OID; not filled into spread fields). Fixed-rate: no SOFR spread, spread fields null (not estimated). Company states no yield; ~10.9% derived by third parties assuming ~5y term, not recorded as a term. New deal not in stored deals[] (stored latest 2026-12-10).",
+        "status": "priced"
+      },
       {
         "date": "2026-12-10",
         "issuer": "Nscale (Monarch Compute Campus, West Virginia; Anthropic capacity)",
@@ -705,8 +719,8 @@
     "_readme": "WebSearch 判读得到的定性开关，脚本读取后并入判定。没有可靠新证据就保持 null(=未观察到)，不要猜。",
     "primary_deal_pulled_or_postponed": null,
     "hyperscaler_capex_guide_cut": null,
-    "cds_5y_bp": 1294,
-    "cds_5y_as_of": "2026-12-15",
-    "cds_source": "Moneycontrol 2026-12-16 citing Bloomberg data: CoreWeave 5y CDS edged up 1bp to 1294bp on 15 Dec 2026 (+123bp week) https://www.moneycontrol.com/news/business/markets/coreweave-cds-spread-widens-123-bps-in-a-week-credit-concerns-ease-for-oracle-nvidia-and-other-ai-linked-firms-14105133.html . NOTE per search-contract 5.6: cds_5y_bp not wired into evaluate(); filling only removes data-gap blind-spot declaration. Prior stored 1293bp @2026-12-14."
+    "cds_5y_bp": 1285,
+    "cds_5y_as_of": "2026-12-16",
+    "cds_source": "Moneycontrol 2026-12-17 citing Bloomberg data: CoreWeave 5y CDS narrowed 9.3bp to 1285bp on 16 Dec 2026 https://www.moneycontrol.com/news/business/markets/coreweave-cds-spread-eases-to-1-285-bps-but-remains-elevated-oracle-debt-protection-costs-rise-14106048.html/amp . NOTE per search-contract 5.6: cds_5y_bp not wired into evaluate(); filling only removes data-gap blind-spot declaration. Prior stored 1294bp @2026-12-15."
   }
 }
