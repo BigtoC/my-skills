@@ -24,9 +24,9 @@
       "rating_cohort": "single_b",
       "note": "公司层无担保高收益债",
       "quote": {
-        "price": 76.39,
+        "price": 76.49,
         "as_of": "2026-12-15",
-        "source": "https://news.kilambi.com/leverage/bond-watch/ : 144A line CUSIP U2069EAE0 last print 76.39 on 15 Dec 2026, 27 trades -> close_clean (as_of<2026-12-16 run date). TRACE print, clean/dirty label not stated, treated as clean per stored precedent. Cross-check registered 21873SAK4 76.00 on 15 Dec 2026, 59 trades; Bondfish related table 76.83 (offer-side related price, discrepancy unresolved, ISIN-matched 144A line per precedent). Prior stored 76.70 @2026-12-14.",
+        "source": "https://news.kilambi.com/leverage/bond-watch/ : 144A line CUSIP U2069EAE0 last print 76.49 on 15 Dec 2026, 27 trades; NO Dec16 print on 144A line -> close_clean, as_of stays 2026-12-15 (do not relabel as Dec16). NOTE discrepancy: stored quote was 76.39 @2026-12-15 from same page; page now shows 76.49 for Dec15 (27 trades both). Cross-check registered 21873SAK4 77.23 on 16 Dec 2026, 80 trades (different line, not chosen per 144A precedent; parent may override). TRACE print, clean/dirty label not stated, treated as clean per stored precedent.",
         "quote_kind": "close_clean"
       }
     },
@@ -45,9 +45,9 @@
       "note": "公司层无担保高收益债，本组规模最大 → 作为 L1 基准债",
       "is_l1_benchmark": true,
       "quote": {
-        "price": 77.18,
-        "as_of": "2026-12-15",
-        "source": "https://news.kilambi.com/leverage/bond-watch/ : 144A line CUSIP U2069EAC4 last print 77.18 on 15 Dec 2026, 16 trades -> close_clean. L1 benchmark bond. TRACE print, clean/dirty label not stated, treated as clean per stored precedent. Cross-check registered 21873SAG3 77.50 on 15 Dec 2026, 97 trades. Prior stored 77.50 @2026-12-14 (144A line).",
+        "price": 77.85,
+        "as_of": "2026-12-16",
+        "source": "https://news.kilambi.com/leverage/bond-watch/ : 144A line CUSIP U2069EAC4 last print 77.85 on 16 Dec 2026, 22 trades -> close_clean (postclose run). L1 benchmark. TRACE print, clean/dirty label not stated, treated as clean per stored precedent. Cross-check registered 21873SAG3 79.12 on 16 Dec 2026, 120 trades (discrepancy vs 144A line unresolved; 144A chosen per stored precedent). Prior stored 77.18 @2026-12-15.",
         "quote_kind": "close_clean"
       }
     },
@@ -65,9 +65,9 @@
       "rating_cohort": "single_b",
       "note": "公司层无担保高收益债",
       "quote": {
-        "price": 77.625,
-        "as_of": "2026-12-15",
-        "source": "Bondfish https://bondfish.com/en/bonds/USU2069EAB66 clean bid 77.50 / offer 77.75 as of December 15, 2026; price=midpoint 77.625 per stored precedent; page states end-of-previous-trading-day data -> close_clean. Cross-check Kilambi 144A U2069EAB6 last print 77.00 on 15 Dec 2026, 15 trades; registered 21873SAC2 77.25 on 16 Dec 2026 (run date, intraday, NOT chosen). Prior stored 78.565 @2026-12-14.",
+        "price": 78.05,
+        "as_of": "2026-12-16",
+        "source": "https://news.kilambi.com/leverage/bond-watch/ : 144A line CUSIP U2069EAB6 last print 78.05 on 16 Dec 2026, 16 trades -> close_clean. TRACE print, clean/dirty label not stated, treated as clean per stored precedent. Cross-check registered 21873SAC2 78.62 on 16 Dec 2026, 78 trades; Bondfish https://bondfish.com/en/bonds/USU2069EAB66 still as of Dec 15 (bid 77.50/offer 77.75), no Dec16 update, so Kilambi Dec16 print used instead of stored Bondfish-midpoint precedent. Prior stored 77.625 @2026-12-15.",
         "quote_kind": "close_clean"
       }
     },
@@ -88,7 +88,7 @@
       "quote": {
         "price": 74.1,
         "as_of": "2026-12-15",
-        "source": "Bondfish https://bondfish.com/en/bonds/XS3333139288 EUR clean bid 73.35 / offer 74.85 as of December 15, 2026; price=midpoint 74.10 per stored precedent -> close_clean. EUR bond: absolute spread N/A per contract, relative EUR HY only. Prior stored 74.765 @2026-12-14.",
+        "source": "Bondfish https://bondfish.com/en/bonds/XS3333139288 EUR clean bid 73.35 / offer 74.85 as of December 15, 2026; price=midpoint 74.10 per stored precedent -> close_clean. No Dec16 update found (page crawled 2026-12-16 22:00 UTC still shows Dec15); as_of stays 2026-12-15, unchanged from stored. EUR bond: absolute spread N/A per contract, relative EUR HY only.",
         "quote_kind": "close_clean"
       }
     },
@@ -109,7 +109,7 @@
       "quote": {
         "price": 98.53,
         "as_of": "2026-12-15",
-        "source": "BondTerminal https://bondterminal.com/calculator/US09216NAA81 last close (15 Dec 2026) 98.53, yield to worst 6.58%, page crawled 2026-12-16 13:57 UTC -> close_clean. ISIN US09216NAA81, alternate USU0921NAA01, CUSIP 09216NAA8. L2 benchmark. Prior stored 98.35 @2026-12-14.",
+        "source": "BondTerminal https://bondterminal.com/calculator/US09216NAA81 last close (15 Dec 2026) 98.53, yield to worst 6.58%, page crawled 2026-12-16 22:00 UTC; no Dec16 close published yet -> close_clean, as_of stays 2026-12-15, unchanged from stored. ISIN US09216NAA81, alternate USU0921NAA01, CUSIP 09216NAA8. L2 benchmark. Kilambi page does not list this CUSIP.",
         "quote_kind": "close_clean"
       }
     },
@@ -127,9 +127,9 @@
       "rating_cohort": null,
       "note": "转债：利差被期权价值污染，不可直读为纯信用利差 → 仅参考，不参与任何判定",
       "quote": {
-        "price": 38.88,
-        "as_of": "2026-12-15",
-        "source": "https://news.kilambi.com/leverage/bond-watch/ : REFERENCE ONLY (convert, not for spread判定). CUSIP 46270CAL3 last print 38.88 on 15 Dec 2026, 21 trades -> close_clean. Clean/dirty label not stated; TRACE print treated as clean per stored precedent. Prior stored 38.93 @2026-12-14.",
+        "price": 38.57,
+        "as_of": "2026-12-16",
+        "source": "https://news.kilambi.com/leverage/bond-watch/ : REFERENCE ONLY (convert, not for spread判定). CUSIP 46270CAL3 last print 38.57 on 16 Dec 2026, 29 trades -> close_clean. Clean/dirty label not stated; TRACE print treated as clean per stored precedent. Prior stored 38.88 @2026-12-15.",
         "quote_kind": "close_clean"
       }
     },
@@ -147,9 +147,9 @@
       "rating_cohort": null,
       "note": "零息转债，同上仅参考",
       "quote": {
-        "price": 43.6,
-        "as_of": "2026-12-15",
-        "source": "REFERENCE ONLY (convert). Bondfish https://bondfish.com/en/bonds/US46270CAF68 clean bid 43.60 / offer 43.60 as of December 15, 2026 -> close_clean. Zero coupon, clean=full. Cross-check Kilambi 46270CAF6 last print 46.50 on 15 Dec 2026, 7 trades (discrepancy unresolved; Bondfish chosen per stored precedent). Prior stored 43.22 @2026-12-14.",
+        "price": 43.67,
+        "as_of": "2026-12-16",
+        "source": "REFERENCE ONLY (convert). https://news.kilambi.com/leverage/bond-watch/ CUSIP 46270CAF6 last print 43.67 on 16 Dec 2026, 11 trades -> close_clean. Cross-check Bondfish https://bondfish.com/en/bonds/US46270CAF68 clean bid/offer 43.60/43.60 as of December 15, 2026 (no Dec16 update); Kilambi Dec16 print used. Zero coupon, clean=full. Prior stored 43.60 @2026-12-15.",
         "quote_kind": "close_clean"
       }
     }
