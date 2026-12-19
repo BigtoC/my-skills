@@ -86,9 +86,9 @@
       "rating_cohort": "single_b",
       "note": "欧元计价，不与美债曲线比；只对 EUR HY 指数(BAMLHE00EHYIOAS)做相对比较",
       "quote": {
-        "price": 74.29,
-        "as_of": "2026-12-17",
-        "source": "Bondfish https://bondfish.com/en/bonds/XS3333139288 : EUR clean bid 73.89 / offer 74.68 as of December 17, 2026; price=midpoint 74.285 rounded 74.29 per stored precedent; page crawled 2026-12-18 13:58 UTC. Prior stored 74.00 @2026-12-16. EUR bond: absolute spread N/A / not_applicable, relative EUR HY only.",
+        "price": 75.12,
+        "as_of": "2026-12-18",
+        "source": "https://bondfish.com/en/bonds/XS3333139288 : Bondfish: EUR clean bid 74.45 / offer 75.78 as of December 18, 2026; price=midpoint 75.115 rounded 75.12 per stored precedent; page crawled 2026-12-19 13:58 UTC. Prior stored 74.29 @2026-12-17 (bid 73.89/offer 74.68). EUR bond: absolute spread N/A / not_applicable, relative EUR HY only.",
         "quote_kind": "close_clean"
       }
     },
@@ -712,6 +712,21 @@
         "size_usd_mm": 400,
         "source": "Force10 Partners AI datacenter briefing, Dec 6 2026 update https://www.force10partners.com/f10_ai_datacenter_briefing_book/ (citing Bloomberg; Debt Serious deal recap; CREFC): 'Blue Owl's CMBS on an Amazon-leased Northern Virginia building priced Dec. 3, cut from $513M marketed; the top class priced at SOFR + 190.' Marketed size $513M cut to $400M priced; final_spread_bp 190 is the top class only; initial spread talk and OID not disclosed -> null, not estimated. Issuer entity name beyond 'Blue Owl' not stated in source.",
         "status": "priced"
+      },
+      {
+        "date": "2026-12-17",
+        "issuer": "Sharon AI (SharonAI Holdings Inc.; borrower SAI AU No. 2 Pty Ltd)",
+        "instrument": "Senior secured GPU-backed SPV debt facility from Brookfield Infrastructure Group funds: Facility A up to US$150mm (45-day drawdown) + Facility B up to US$250mm (12-month drawdown), 3-year, monthly interest, max 50% net LTV, commitment fee 2.46% p.a. on undrawn",
+        "size_usd_mm": 400,
+        "base_rate": "FIXED",
+        "initial_spread_bp": null,
+        "final_spread_bp": null,
+        "initial_oid": null,
+        "final_oid": null,
+        "final_yield_pct": 12.67,
+        "status": "priced",
+        "purpose": "Expand NVIDIA GPU AI infrastructure; second in planned series supporting >68,000 GPU deployment 2026-2027; secured by GPU infrastructure, project assets and contracted customer cash flows",
+        "source": "Converge Digest 2026-12-19 summarising SEC Form 8-K dated 2026-12-18 https://convergedigest.com/sharon-ai-brookfield-400m-gpu-financing-12-67-percent/ : agreement executed 2026-12-17, fixed 12.67%, facilities $150mm+$250mm. Corroborated https://techandbusiness.org/newswire/9UMM9uhvvmJJpsHHUzKZjk (2026-12-18). Fixed-rate: no SOFR spread/OID disclosed, fields null (not estimated). Source wording 'secured/entered into/committed facility', nothing shown drawn; 'priced' is nearest enum value. Prior Sharon AI facility 2026-10-01 $356mm at 9.95% already stored; this is a separate second facility."
       }
     ]
   },
