@@ -107,9 +107,9 @@
       "note": "项目层 SPV，背后是 AWS 10-15 年租约 → L2 真正的主题指标。这条走阔才是论点崩坏",
       "is_l2_benchmark": true,
       "quote": {
-        "price": 98.9,
-        "as_of": "2026-12-17",
-        "source": "BondTerminal https://bondterminal.com/calculator/US09216NAA81 : last close (17 Dec 2026) price 98.90, yield to worst 6.46%; page crawled 2026-12-18 13:58 UTC. Clean/dirty not explicitly labelled; treated as clean per stored precedent. Prior stored 98.41 @2026-12-16. L2 benchmark.",
+        "price": 99.16,
+        "as_of": "2026-12-18",
+        "source": "BondTerminal https://bondterminal.com/calculator/US09216NAA81 : last close (18 Dec 2026) price 99.16, yield to worst 6.38%; page crawled 2026-12-19 22:00 UTC. Clean/dirty not explicitly labelled; treated as clean per stored precedent. Prior stored 98.90 @2026-12-17. L2 benchmark.",
         "quote_kind": "close_clean"
       }
     },
