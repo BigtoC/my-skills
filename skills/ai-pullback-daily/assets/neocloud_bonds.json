@@ -734,8 +734,8 @@
     "_readme": "WebSearch 判读得到的定性开关，脚本读取后并入判定。没有可靠新证据就保持 null(=未观察到)，不要猜。",
     "primary_deal_pulled_or_postponed": null,
     "hyperscaler_capex_guide_cut": null,
-    "cds_5y_bp": 1179.8,
-    "cds_5y_as_of": "2026-12-17",
-    "cds_source": "Moneycontrol 2026-12-18 citing Bloomberg data: CoreWeave 5y CDS narrowed 105.0bp to 1179.8bp (rounded 1180bp) on 17 Dec 2026 https://www.moneycontrol.com/news/business/markets/coreweave-cds-spread-plunges-105-bps-as-ai-debt-concerns-ease-oracle-nvidia-spreads-decline-14106937.html . Prior stored 1285bp @2026-12-16. NOTE per search-contract 5.6: cds_5y_bp not wired into evaluate(); filling only removes data-gap blind-spot declaration. Alternate DTCC/SEC-derived series (macrofinance.ai) shows different level - not used, Bloomberg series kept for continuity with stored."
+    "cds_5y_bp": 1169.2,
+    "cds_5y_as_of": "2026-12-18",
+    "cds_source": "Moneycontrol 2026-12-21 citing Bloomberg data: CoreWeave 5y CDS 1169.2bp on 18 Dec 2026, -10.6bp d/d https://www.moneycontrol.com/news/business/markets/coreweave-cds-spread-narrows-124-bps-in-a-week-oracle-nvidia-debt-protection-costs-continue-to-ease-14108256.html . Prior stored 1179.8bp @2026-12-17. NOTE per search-contract 5.6: cds_5y_bp not wired into evaluate()."
   }
 }
