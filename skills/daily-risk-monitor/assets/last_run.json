@@ -2,275 +2,169 @@
   "signals": {
     "1": {
       "state": "🟢",
-      "notes": "HY OAS 3.55% @12-04，4周 +13bp（0.28× 自身 p95 46bp）；SPX 未创新高；IG 0.94%(+1bp,线12)/BBB 1.18%(+2bp,线14) 观察腿不计数；分化 none"
+      "notes": "HY OAS 3.65% @2026-12-18 4w-11bp spread leg false; IG0.97 -1bp BBB1.22 0bp obs legs own lines +12/+14, divergence none"
     },
     "2": {
       "state": "🟢",
-      "notes": "SPX 12-07 收 7222.54 未创 252 日收盘新高（距 10-06 高点 −7.63%）→前提不成立；barchart JS 空壳 / stockcharts 405 / 检索无当期，比例本身未取得"
+      "notes": "SPX not new high -6.01% @2026-12-21 premise false; above200DMA ~51% Palanor fallback, Barchart stale 50.09 crawled12-19"
     },
     "3": {
-      "state": "⚪️",
-      "notes": "Flow Show/ZeroHedge/Reuters/MarketWatch/BI/FT/Mitrade/x.com 两轮检索无 10-16 之后读数；上次 7.4 @2026-10-16，滞后 7 周"
+      "state": "🟢",
+      "notes": "BofA 5.6 FlowShow pub2026-12-17 prior6.0 no newer"
     },
     "4": {
-      "state": "🟡",
-      "notes": "VIX 21.67 < VIX3M 22.54 @12-04（FRED 同源同日），正价差 +0.87，VIX/VIX3M 0.961，距倒挂 <10%"
+      "state": "🟢",
+      "notes": "VIX17.39<VIX3M20.29 @2026-12-18 FRED same source contango"
     },
     "5": {
       "state": "🟢",
-      "notes": "净流动性 $5,774.2B @12-02，周减 −$55.5B，非连4周降（11-25 周为增）"
+      "notes": "Net liquidity $5890.1B @2026-12-16, last2w up, not 4w down"
     },
     "6": {
       "state": "🟢",
-      "notes": "SPX 未创新高→前提不成立；stockcharts $NYAD 405、检索无同构造读数"
+      "notes": "SPX not new high premise false; NYSE net +562/+581 sources differ @2026-12-21"
     },
     "7": {
       "state": "🟢",
-      "notes": "NAAIM 48.6 @2026-12-02 周（前周 54.5），第二级转载 TheStreet 12-04；naaim.org 订阅制"
+      "notes": "NAAIM 47.13 @2026-12-16 prior57.29 secondary citation, primary gated"
     },
     "8": {
       "state": "🟢",
-      "notes": "AAII 多空差 +8.0 @12-02周（bull 42.7/bear 34.7），近4周 >30 周数=0；12-09 周未发布"
+      "notes": "AAII spread -1.0 bull39.2 bear40.2 @2026-12-16 weeks>30 =0"
     },
     "9": {
       "state": "🟢",
-      "notes": "CNN F&G 31.97 fear @12-07 收盘；1周前 32.46，1月前 24.35，30日峰值 43.2 @12-02"
+      "notes": "CNN F&G 40.1 fear @2026-12-21/22 prev40.1 peak30d44.5 hard4 false"
     },
     "10": {
-      "state": "⚪️",
-      "notes": "cboe 日页 Equity 值无交易日期、带 dt 参数同值，不用；上次 0.47 @2026-12-03，滞后 5 天（0.7 周）"
+      "state": "🟢",
+      "notes": "Equity Put/Call 0.57 @2026-12-21 Cboe, total0.76 not used"
     },
     "11": {
-      "state": "🟡",
-      "notes": "FINRA 2026-10 $1,448,360M（10月↓ −2.14%，首月下降；YoY +22.36%），11 月未发布；macromicro 403→FINRA 原表"
+      "state": "🔴",
+      "notes": "Margin Debt $1360714M @2026-11 YoY+12.1% 2mo down cum-8.06%"
     },
     "12": {
-      "state": "⚪️",
-      "notes": "GuruFocus 403、openinsider 503 无方向性观察；上次 0.23 @2026-07，滞后 18 周"
+      "state": "🟢",
+      "notes": "GuruFocus USA Overall 0.48 headline/0.47 stats @2026-12-01 revised from0.51 lag3.0w"
     },
     "13": {
       "state": "🔴",
-      "notes": "IPO 金额 YTD $230.3B +532.8%（扣最大单案 $81.34B 后仍 +309.3%）；件数 124 −36.7% @12-08 Renaissance"
+      "notes": "IPO 125 -38.1% amount $230.3B +423% largest Anthropic $81.34B 35.3% ex-largest +238.3%"
     },
     "14": {
       "state": "🟢",
-      "notes": "BTC +0.0053% / ETH +0.0100% / SOL −0.0005% 每8h，Hyperliquid（Binance 451）"
+      "notes": "Funding Hyperliquid BTC-0.0025 ETH0.0083 SOL-0.0014%/8h @2026-12-22; Binance451 fallback, persist UNKNOWN, not comparable prior CoinGlass"
     },
     "15": {
-      "state": "⚪️",
-      "notes": "coinglass v4 API key missing/fapi 无 data/网页汇总格占位符/两轮检索无当日读数；上次 $48.7M（多 $27.8M/空 $20.9M）@2026-11-01，滞后 5 周"
+      "state": "🟢",
+      "notes": "Liquidations $250.61M 24h snapshot2026-12-22T00:29Z long$196.15M>short$54.46M; later FXStreet $262.54M not merged; last $257M @2026-12-21"
     },
     "16": {
-      "state": "🔴",
-      "notes": "CoinGecko 55.32% @12-08；24h +3.53%（相对，上升）；7d −5.58%（相对，−3.27pt，基准 12-01 同源）>3% 触发"
+      "state": "🟢",
+      "notes": "Dominance 54.15% CoinGecko 24h rel+2.88% 7d rel+1.57% base2026-12-15 same source, history88d"
     },
     "17": {
       "state": "🔴",
-      "notes": "稳定币 $241.19B @12-08，7d −$1.42B 净流出；14d −$3.04B；1d +$0.41B"
+      "notes": "Stablecoins $239.19B 7d-$2.83B 1d-$0.26B 14d-$2.00B @2026-12-22"
     },
     "18": {
-      "state": "🟢",
-      "notes": "隐含跳空 SP500 +0.37% / XYZ100 +0.67%（对 --from-fred 12-07 收盘，滞后 1 天）；资金费率年化 +5.47%/+2.67%"
+      "state": "🟡",
+      "notes": "XYZ100 gap-0.96% vs NDX27897.92 @2026-12-21 lag1d funding ann-8.2%; SP500 gap+0.36% vs SPX7301.33 @2026-12-18 lag4d stale funding ann-9.85% near -10% line"
     },
     "19": {
       "state": "🟢",
-      "notes": "SPX −1.02% = 0.58σ @12-07；BTC +0.33% = 0.07σ @12-08（未收盘日K）"
+      "notes": "SPX +0.66% 0.39sigma @2026-12-21 BTC -0.27% 0.05sigma @2026-12-22"
     },
     "20": {
       "state": "🔴",
-      "notes": "VRP −6.25（FRED VIX 21.67 @12-04 − RV20 27.92 @12-04，同日）为负"
+      "notes": "VRP -12.75 VIX17.39 FRED RV30.14 @2026-12-18"
     },
     "21": {
       "state": "🟢",
-      "notes": "SPY −0.95% @12-07 未跌逾 1% → 不适用"
+      "notes": "SPY +0.56% not applicable @2026-12-21"
     },
     "22": {
-      "state": "🟢",
-      "notes": "RSP −0.91% vs SPY −0.95%，+0.04pt @12-07，广度一致（普跌）"
+      "state": "🟡",
+      "notes": "RSP-SPY -0.68pt @2026-12-21 RSP-0.12% SPY+0.56%"
     },
     "23": {
       "state": "🟢",
-      "notes": "T10Y2Y +0.22 / T10Y3M +0.64 @12-07，30日内未倒挂"
+      "notes": "T10Y2Y+0.16 T10Y3M+0.57 @2026-12-21 positive, no recent inversion in 30obs"
     },
     "24": {
       "state": "🟢",
-      "notes": "Sahm −0.03 @2026-11"
+      "notes": "Sahm -0.03 @2026-11"
     },
     "25": {
       "state": "🟢",
-      "notes": "LEI 99.3 @2026-10（11-19 发布，下期 12-18），6个月 +0.1%（官方未年化；年化约 +0.2%）> −4%"
+      "notes": "LEI 98.8 @2026-11 6m ann -1.2% release2026-12-18"
     },
     "26": {
       "state": "🟡",
-      "notes": "SPX 7222.54 vs 200DMA 7368.83，−1.99%，斜率 +0.60%，站稳连续 0 日 @12-07 → 过渡"
+      "notes": "SPX7349.16 below200DMA7382.46 -0.45% slope+0.46% streak0 @2026-12-21"
     },
     "27": {
       "state": "🔴",
-      "notes": "Buffett 255.05% @2026-Q2（FRED 同季对齐）；对照 244%（06-30 currentmarketvaluation）"
+      "notes": "Buffett 254.66% @2026-07-01 same-quarter FRED lag174d; crosscheck228.5/220.6 diff caliber not substitute"
     },
     "28": {
       "state": "⚪️",
-      "notes": "multpl.com curl exit 35 ×2 + web_fetch 503；上次 36.44 @2026-11-20，滞后 2.6 周（18 天）"
+      "notes": "multpl curl52; last CAPE36.44 @2026-11-20 lag4.6w"
     },
     "29": {
       "state": "🟡",
-      "notes": "AAII 家庭股票配置 68.35% @2026-11（债 15.89/现金 15.76），12 月未发布"
+      "notes": "AAII stocks68.3% @2026-11 near >70%"
     },
     "30": {
       "state": "🔴",
-      "notes": "Margin Debt/GDP 4.38% @2026-10（路径② 自算 1,448.36B/GDP 33,056.2B @2026-Q3）；路径① GuruFocus 403"
+      "notes": "MarginDebt/GDP 4.12% @2026-11 self-calc path"
     }
   },
   "hard_thresholds": {
     "1": {
       "symbol": "❌",
-      "name": "VIX 突破并站稳（>25 且连续 3 个交易日）",
-      "notes": "FRED VIXCLS 12-02 18.38 / 12-03 18.46 / 12-04 21.67 → 未连 3 日 >25"
+      "name": "VIX 突破并站稳（>25 且连续 3 个交易日）"
     },
     "2": {
       "symbol": "⚠️",
-      "name": "Margin Debt 月减（连续 3 个月）",
-      "notes": "8月 1,453,832 / 9月 1,480,054↑ / 10月 1,448,360↓ → 连减 1/3 个月，部分成立"
+      "name": "Margin Debt 月减（连续 3 个月）"
     },
     "3": {
       "symbol": "❌",
-      "name": "HY Spread 扩张（>4.5%）",
-      "notes": "HY OAS 3.55% @12-04 < 4.5%"
+      "name": "HY Spread 扩张（>4.5%）"
     },
     "4": {
       "symbol": "❌",
-      "name": "Fear & Greed 从高位回落（>75 跌回 <50）",
-      "notes": "F&G 31.97 @12-07；30日峰值 43.2 未曾 >75，脚本回 false"
+      "name": "Fear & Greed 从高位回落（>75 跌回 <50）"
     },
     "5": {
       "symbol": "❌",
-      "name": "A/D Line 顶背离（SPX 新高但 A/D 未创新高）",
-      "notes": "SPX 未创新高（距 10-06 高点 −7.63%），前提不成立"
+      "name": "A/D Line 顶背离（SPX 新高但 A/D 未创新高）"
     },
     "6": {
-      "symbol": "⚪️",
-      "name": "BofA Bull & Bear（>8.0）",
-      "notes": "BofA 无 10-16 之后读数；上次 7.4 @2026-10-16，滞后 7 周"
+      "symbol": "❌",
+      "name": "BofA Bull & Bear（>8.0）"
     },
     "7": {
-      "symbol": "⚪️",
-      "name": "Insider Buy/Sell（<0.17）",
-      "notes": "GuruFocus 403 / openinsider 503；上次 0.23 @2026-07，滞后 18 周"
+      "symbol": "❌",
+      "name": "Insider Buy/Sell（<0.17）"
     }
   },
   "tracks": {
     "strategic": {
-      "baseline_pct": 100,
-      "trigger_count": 0,
-      "valuation_env": "🔴"
+      "baseline_pct": 100
     },
     "tactical": {
       "state": "🟡",
-      "factor": 1.0,
       "above_200dma": false,
       "dma200_slope_positive": true
     }
   },
-  "date": "2026-12-08",
-  "updated_at": "2026-12-08 08:06:41+0000",
+  "date": "2026-12-22",
+  "updated_at": "2026-12-22 08:00:16+0000",
   "written_by": "snapshot.py",
   "history": [
-    {
-      "date": "2026-11-24",
-      "trigger_count": 0,
-      "unknown_count": 2,
-      "strategic_baseline_pct": 100,
-      "tactical_state": "🟡",
-      "above_200dma": false
-    },
-    {
-      "date": "2026-11-25",
-      "trigger_count": 1,
-      "unknown_count": 2,
-      "strategic_baseline_pct": 100,
-      "tactical_state": "🟡",
-      "above_200dma": false
-    },
-    {
-      "date": "2026-11-27",
-      "trigger_count": 1,
-      "unknown_count": 2,
-      "strategic_baseline_pct": 100,
-      "tactical_state": "🟡",
-      "above_200dma": false
-    },
-    {
-      "date": "2026-11-28",
-      "trigger_count": 1,
-      "unknown_count": 2,
-      "strategic_baseline_pct": 100,
-      "tactical_state": "🟡",
-      "above_200dma": false
-    },
-    {
-      "date": "2026-11-29",
-      "trigger_count": 1,
-      "unknown_count": 2,
-      "strategic_baseline_pct": 100,
-      "tactical_state": "🟡",
-      "above_200dma": false
-    },
-    {
-      "date": "2026-11-30",
-      "trigger_count": 1,
-      "unknown_count": 2,
-      "strategic_baseline_pct": 100,
-      "tactical_state": "🟡",
-      "above_200dma": false
-    },
-    {
-      "date": "2026-12-01",
-      "trigger_count": 0,
-      "unknown_count": 2,
-      "strategic_baseline_pct": 100,
-      "tactical_state": "🟡",
-      "above_200dma": false
-    },
-    {
-      "date": "2026-12-02",
-      "trigger_count": 0,
-      "unknown_count": 2,
-      "strategic_baseline_pct": 100,
-      "tactical_state": "🟡",
-      "above_200dma": true
-    },
-    {
-      "date": "2026-12-03",
-      "trigger_count": 0,
-      "unknown_count": 2,
-      "strategic_baseline_pct": 100,
-      "tactical_state": "🟡",
-      "above_200dma": true
-    },
-    {
-      "date": "2026-12-04",
-      "trigger_count": 0,
-      "unknown_count": 2,
-      "strategic_baseline_pct": 100,
-      "tactical_state": "🟡",
-      "above_200dma": true
-    },
-    {
-      "date": "2026-12-05",
-      "trigger_count": 0,
-      "unknown_count": 2,
-      "strategic_baseline_pct": 100,
-      "tactical_state": "🟡",
-      "above_200dma": false
-    },
-    {
-      "date": "2026-12-06",
-      "trigger_count": 0,
-      "unknown_count": 2,
-      "strategic_baseline_pct": 100,
-      "tactical_state": "🟡",
-      "above_200dma": false
-    },
     {
       "date": "2026-12-07",
       "trigger_count": 0,
@@ -283,6 +177,102 @@
       "date": "2026-12-08",
       "trigger_count": 0,
       "unknown_count": 2,
+      "strategic_baseline_pct": 100,
+      "tactical_state": "🟡",
+      "above_200dma": false
+    },
+    {
+      "date": "2026-12-11",
+      "trigger_count": 0,
+      "unknown_count": 1,
+      "strategic_baseline_pct": 100,
+      "tactical_state": "🟡",
+      "above_200dma": false
+    },
+    {
+      "date": "2026-12-12",
+      "trigger_count": 0,
+      "unknown_count": 1,
+      "strategic_baseline_pct": 100,
+      "tactical_state": "🟡",
+      "above_200dma": false
+    },
+    {
+      "date": "2026-12-13",
+      "trigger_count": 0,
+      "unknown_count": 1,
+      "strategic_baseline_pct": 100,
+      "tactical_state": "🟡",
+      "above_200dma": false
+    },
+    {
+      "date": "2026-12-14",
+      "trigger_count": 0,
+      "unknown_count": 1,
+      "strategic_baseline_pct": 100,
+      "tactical_state": "🟡",
+      "above_200dma": false
+    },
+    {
+      "date": "2026-12-15",
+      "trigger_count": 0,
+      "unknown_count": 1,
+      "strategic_baseline_pct": 100,
+      "tactical_state": "🟡",
+      "above_200dma": false
+    },
+    {
+      "date": "2026-12-16",
+      "trigger_count": 0,
+      "unknown_count": 1,
+      "strategic_baseline_pct": 100,
+      "tactical_state": "🟡",
+      "above_200dma": false
+    },
+    {
+      "date": "2026-12-17",
+      "trigger_count": 0,
+      "unknown_count": 0,
+      "strategic_baseline_pct": 100,
+      "tactical_state": "🟡",
+      "above_200dma": false
+    },
+    {
+      "date": "2026-12-18",
+      "trigger_count": 0,
+      "unknown_count": 0,
+      "strategic_baseline_pct": 100,
+      "tactical_state": "🟡",
+      "above_200dma": false
+    },
+    {
+      "date": "2026-12-19",
+      "trigger_count": 0,
+      "unknown_count": 1,
+      "strategic_baseline_pct": 100,
+      "tactical_state": "🟡",
+      "above_200dma": false
+    },
+    {
+      "date": "2026-12-20",
+      "trigger_count": 0,
+      "unknown_count": 1,
+      "strategic_baseline_pct": 100,
+      "tactical_state": "🟡",
+      "above_200dma": false
+    },
+    {
+      "date": "2026-12-21",
+      "trigger_count": 0,
+      "unknown_count": 1,
+      "strategic_baseline_pct": 100,
+      "tactical_state": "🟡",
+      "above_200dma": false
+    },
+    {
+      "date": "2026-12-22",
+      "trigger_count": 0,
+      "unknown_count": 0,
       "strategic_baseline_pct": 100,
       "tactical_state": "🟡",
       "above_200dma": false
