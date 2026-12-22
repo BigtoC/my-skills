@@ -86,9 +86,9 @@
       "rating_cohort": "single_b",
       "note": "欧元计价，不与美债曲线比；只对 EUR HY 指数(BAMLHE00EHYIOAS)做相对比较",
       "quote": {
-        "price": 75.12,
-        "as_of": "2026-12-18",
-        "source": "https://bondfish.com/en/bonds/XS3333139288 : Bondfish: EUR clean bid 74.45 / offer 75.78 as of December 18, 2026; price=midpoint 75.115 rounded 75.12 per stored precedent; page crawled 2026-12-19 13:58 UTC. Prior stored 74.29 @2026-12-17 (bid 73.89/offer 74.68). EUR bond: absolute spread N/A / not_applicable, relative EUR HY only.",
+        "price": 75.85,
+        "as_of": "2026-12-21",
+        "source": "https://bondfish.com/en/bonds/XS3333139288 : Bondfish EUR clean bid 75.24 / offer 76.46 as of 21 Dec 2026; price=midpoint 75.85 per stored precedent. Prior stored 75.12 @2026-12-18. EUR bond: absolute spread N/A, relative EUR HY only.",
         "quote_kind": "close_clean"
       }
     },
