@@ -3,7 +3,7 @@
     {
       "date": "2026-12-21",
       "mode": "postclose",
-      "generated_at": "2026-12-21T14:03:50+00:00",
+      "generated_at": "2026-12-21T22:01:35+00:00",
       "tripwires": {
         "1": {
           "value": "🟡",
@@ -38,21 +38,21 @@
       },
       "credit": {
         "L1": {
-          "value": "🟢",
+          "value": "🔴",
           "last_evidence_date": "2026-12-21",
           "carried_forward": false,
           "not_supplied": false
         },
         "L2": {
           "value": "🟢",
-          "last_evidence_date": "2026-12-18",
-          "carried_forward": true,
+          "last_evidence_date": "2026-12-21",
+          "carried_forward": false,
           "not_supplied": false
         },
         "L3": {
           "value": "🟡",
-          "last_evidence_date": "2026-12-18",
-          "carried_forward": true,
+          "last_evidence_date": "2026-12-21",
+          "carried_forward": false,
           "not_supplied": false
         },
         "L4": {
@@ -70,10 +70,10 @@
       },
       "pushed": false,
       "gate": {
-        "force_full_push": null,
+        "force_full_push": false,
         "reasons": [],
-        "gate_undetermined": true,
-        "recommended_full_push": true,
+        "gate_undetermined": false,
+        "recommended_full_push": false,
         "baseline_date": "2026-12-20"
       }
     },
