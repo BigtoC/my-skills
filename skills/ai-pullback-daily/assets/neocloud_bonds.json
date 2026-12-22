@@ -24,9 +24,9 @@
       "rating_cohort": "single_b",
       "note": "公司层无担保高收益债",
       "quote": {
-        "price": 79.85,
-        "as_of": "2026-12-21",
-        "source": "https://bondfish.com/en/bonds/USU2069EAE06 : Bondfish clean bid 79.74 / offer 79.96 as of 21 Dec 2026; price=midpoint 79.85 per stored precedent. CUSIP U2069EAE0, ISIN USU2069EAE06. Kilambi TRACE tape still last print 78.13 on 18 Dec 2026 (32 trades), no 21 Dec print posted.",
+        "price": 79.74,
+        "as_of": "2026-12-22",
+        "source": "https://news.kilambi.com/leverage/bond-watch/ : TRACE last print 79.74 on 22 Dec 2026, 26 trades, CUSIP U2069EAE0 (144A line, same line as stored); clean/dirty not stated, treated as clean per stored precedent. Bondfish still as of 21 Dec (bid 79.74/offer 79.96) https://bondfish.com/en/bonds/USU2069EAE06",
         "quote_kind": "close_clean"
       }
     },
@@ -45,9 +45,9 @@
       "note": "公司层无担保高收益债，本组规模最大 → 作为 L1 基准债",
       "is_l1_benchmark": true,
       "quote": {
-        "price": 81.52,
-        "as_of": "2026-12-18",
-        "source": "https://news.kilambi.com/leverage/bond-watch/ : 144A line CUSIP U2069EAC4 last print 81.52 on 18 Dec 2026, 18 trades; crawled 2026-12-18 22:02 UTC. TRACE print, clean/dirty not stated, treated as clean per stored precedent. Prior 77.85 @2026-12-16 on same stored line. Registered line 21873SAG3 80.50 on 18 Dec not substituted. L1 benchmark.",
+        "price": 81.12,
+        "as_of": "2026-12-22",
+        "source": "https://news.kilambi.com/leverage/bond-watch/ : TRACE last print 81.12 on 22 Dec 2026, 28 trades, CUSIP U2069EAC4 (144A line, same line as stored; registered line 21873SAG3 80.95 same day not substituted); clean/dirty not stated, treated as clean per stored precedent. L1 benchmark.",
         "quote_kind": "close_clean"
       }
     },
@@ -65,9 +65,9 @@
       "rating_cohort": "single_b",
       "note": "公司层无担保高收益债",
       "quote": {
-        "price": 80.595,
-        "as_of": "2026-12-21",
-        "source": "https://bondfish.com/en/bonds/USU2069EAB66 : Bondfish clean bid 80.56 / offer 80.63 as of 21 Dec 2026; price=midpoint 80.595 per stored precedent. CUSIP U2069EAB6, ISIN USU2069EAB66. Kilambi TRACE still 81.10 on 18 Dec 2026 (9 trades).",
+        "price": 80.95,
+        "as_of": "2026-12-22",
+        "source": "https://news.kilambi.com/leverage/bond-watch/ : TRACE last print 80.95 on 22 Dec 2026, 19 trades, CUSIP U2069EAB6 (144A line, same line as stored); clean/dirty not stated, treated as clean per stored precedent. Bondfish still as of 21 Dec (bid 80.56/offer 80.63).",
         "quote_kind": "close_clean"
       }
     },
@@ -127,9 +127,9 @@
       "rating_cohort": null,
       "note": "转债：利差被期权价值污染，不可直读为纯信用利差 → 仅参考，不参与任何判定",
       "quote": {
-        "price": 40.55,
-        "as_of": "2026-12-17",
-        "source": "https://news.kilambi.com/leverage/bond-watch/ : REFERENCE ONLY (convert, not_applicable for spread判定). CUSIP 46270CAL3 last print 40.55 on 17 Dec 2026, 25 trades; crawled 2026-12-18 13:58 UTC; no 18 Dec print. Clean/dirty not stated; TRACE print treated as clean per stored precedent. Unchanged from stored.",
+        "price": 40.06,
+        "as_of": "2026-12-22",
+        "source": "https://news.kilambi.com/leverage/bond-watch/ : REFERENCE ONLY (convert, not_applicable for spread判定). CUSIP 46270CAL3 last print 40.06 on 22 Dec 2026, 22 trades; clean/dirty not stated, TRACE print treated as clean per stored precedent.",
         "quote_kind": "close_clean"
       }
     },
@@ -147,9 +147,9 @@
       "rating_cohort": null,
       "note": "零息转债，同上仅参考",
       "quote": {
-        "price": 48.37,
-        "as_of": "2026-12-18",
-        "source": "https://news.kilambi.com/leverage/bond-watch/ : REFERENCE ONLY (convert, not_applicable for spread判定). CUSIP 46270CAF6 last print 48.37 on 18 Dec 2026, 17 trades; crawled 2026-12-18 22:02 UTC. Zero coupon, clean=full. Prior 46.00 @2026-12-17.",
+        "price": 47.63,
+        "as_of": "2026-12-22",
+        "source": "https://news.kilambi.com/leverage/bond-watch/ : REFERENCE ONLY (convert, not_applicable for spread判定). CUSIP 46270CAF6 last print 47.63 on 22 Dec 2026, 26 trades; zero coupon, clean=full.",
         "quote_kind": "close_clean"
       }
     }
@@ -161,6 +161,20 @@
       "spread_bp 用基准利率(SOFR/UST)之上的点数；oid 是发行折价(面值100)。脚本按 SOFR 折算全包成本。"
     ],
     "deals": [
+      {
+        "date": "2026-12-22",
+        "issuer": "Duos Technologies Group, Inc. (Duos Edge AI)",
+        "instrument": "Senior secured promissory bridge note, 90-day maturity extendable +90 days, secured by all assets; $30mm received at closing, $20mm escrow pending conditions",
+        "size_usd_mm": 50,
+        "base_rate": null,
+        "initial_spread_bp": null,
+        "final_spread_bp": null,
+        "initial_oid": null,
+        "final_oid": 92.5,
+        "status": "priced",
+        "purpose": "Advance development of 10-year 20 MW colocation campus for unnamed public CSP (>$400mm contract value, deployment from 2027-Q2); bridge to larger long-term project financing in advanced discussions",
+        "source": "Issuer GlobeNewswire release 2026-12-22 https://www.globenewswire.com/news-release/2026/12/22/3425867/12618/en/duos-technologies-closed-50-million-non-dilutive-bridge-financing-to-accelerate-20-mw-data-center-campus.html : closed $50mm funding for $54.054mm note = 7.5% OID (final_oid 92.5); coupon/base rate/spread not disclosed -> null, not estimated; no initial talk disclosed. Small issuer, not previously in deals[]."
+      },
       {
         "base_rate": "FIXED",
         "date": "2026-12-16",
