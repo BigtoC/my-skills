@@ -45,9 +45,9 @@
       "note": "公司层无担保高收益债，本组规模最大 → 作为 L1 基准债",
       "is_l1_benchmark": true,
       "quote": {
-        "price": 81.12,
-        "as_of": "2026-12-22",
-        "source": "https://news.kilambi.com/leverage/bond-watch/ : TRACE last print 81.12 on 22 Dec 2026, 28 trades, CUSIP U2069EAC4 (144A line, same line as stored; registered line 21873SAG3 80.95 same day not substituted); clean/dirty not stated, treated as clean per stored precedent. L1 benchmark.",
+        "price": 81.49,
+        "as_of": "2026-12-23",
+        "source": "https://news.kilambi.com/leverage/bond-watch/ TRACE last print 81.49 on 23 Dec 2026, 24 trades, CUSIP U2069EAC4 144A line same as stored; registered line 21873SAG3 81.12 same day not substituted. L1 benchmark.",
         "quote_kind": "close_clean"
       }
     },
@@ -65,10 +65,10 @@
       "rating_cohort": "single_b",
       "note": "公司层无担保高收益债",
       "quote": {
-        "price": 81.57,
+        "price": 81.0,
         "as_of": "2026-12-23",
-        "source": "https://news.kilambi.com/leverage/bond-watch/ TRACE last print 81.57 on 23 Dec 2026 (today, 21 trades), CUSIP U2069EAB6 144A line same as stored; stored was 80.95 @2026-12-22. as_of=RUN_DATE so intraday_indicative per neocloud-credit.md editor note.",
-        "quote_kind": "intraday_indicative"
+        "source": "https://news.kilambi.com/leverage/bond-watch/ TRACE last print 81.00 on 23 Dec 2026, 24 trades, CUSIP U2069EAB6 144A line same as stored; registered line 21873SAC2 81.29 same day not substituted. Postclose final, supersedes intraday 81.57.",
+        "quote_kind": "close_clean"
       }
     },
     {
