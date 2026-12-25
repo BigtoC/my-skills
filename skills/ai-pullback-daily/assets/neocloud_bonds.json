@@ -24,9 +24,9 @@
       "rating_cohort": "single_b",
       "note": "公司层无担保高收益债",
       "quote": {
-        "price": 78.95,
-        "as_of": "2026-12-22",
-        "source": "https://news.kilambi.com/leverage/bond-watch/ TRACE 78.95 on 22 Dec 2026, 27 trades, CUSIP U2069EAE0 144A line same as stored; NOTE stored 79.74/26 trades same date/CUSIP - page has since updated, parent to decide overwrite. Registered line 21873SAK4 79.44 same day not substituted.",
+        "price": 80.75,
+        "as_of": "2026-12-24",
+        "source": "https://news.kilambi.com/leverage/bond-watch/ TRACE last print 80.75 on 24 Dec 2026, 21 trades, CUSIP U2069EAE0 144A line same as stored; registered line 21873SAK4 80.00 same day not substituted.",
         "quote_kind": "close_clean"
       }
     },
