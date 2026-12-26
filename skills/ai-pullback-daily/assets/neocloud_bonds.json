@@ -45,9 +45,9 @@
       "note": "公司层无担保高收益债，本组规模最大 → 作为 L1 基准债",
       "is_l1_benchmark": true,
       "quote": {
-        "price": 81.49,
+        "price": 81.44,
         "as_of": "2026-12-23",
-        "source": "https://news.kilambi.com/leverage/bond-watch/ TRACE last print 81.49 on 23 Dec 2026, 24 trades, CUSIP U2069EAC4 144A line same as stored; registered line 21873SAG3 81.12 same day not substituted. L1 benchmark.",
+        "source": "https://news.kilambi.com/leverage/bond-watch/ TRACE last print 81.44 on 23 Dec 2026, 24 trades, CUSIP U2069EAC4 144A line; stored 81.49 same date/CUSIP - page revised. Registered line 21873SAG3 81.71 on 24 Dec 2026, 52 trades, not substituted per stored precedent. L1 benchmark.",
         "quote_kind": "close_clean"
       }
     },
@@ -86,9 +86,9 @@
       "rating_cohort": "single_b",
       "note": "欧元计价，不与美债曲线比；只对 EUR HY 指数(BAMLHE00EHYIOAS)做相对比较",
       "quote": {
-        "price": 75.61,
-        "as_of": "2026-12-24",
-        "source": "https://bondfish.com/en/bonds/XS3333139288 clean bid 74.87/offer 76.35 as of 24 Dec 2026; price=midpoint 75.61 per stored precedent; bid/offer width 1.48 pts. EUR: absolute spread N/A.",
+        "price": 75.6,
+        "as_of": "2026-12-25",
+        "source": "https://bondfish.com/en/bonds/XS3333139288 clean bid 74.85/offer 76.35 as of 25 Dec 2026; price=midpoint 75.60 per stored precedent; stored 75.61 @2026-12-24 (bid 74.87/offer 76.35). EUR: absolute spread N/A.",
         "quote_kind": "close_clean"
       }
     },
