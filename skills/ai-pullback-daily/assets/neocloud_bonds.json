@@ -24,9 +24,9 @@
       "rating_cohort": "single_b",
       "note": "公司层无担保高收益债",
       "quote": {
-        "price": 80.75,
-        "as_of": "2026-12-24",
-        "source": "https://news.kilambi.com/leverage/bond-watch/ TRACE last print 80.75 on 24 Dec 2026, 21 trades, CUSIP U2069EAE0 144A line same as stored; registered line 21873SAK4 80.00 same day not substituted.",
+        "price": 80.65,
+        "as_of": "2026-12-28",
+        "source": "https://news.kilambi.com/leverage/bond/u2069eae0/ TRACE last print 80.65 on 28 Dec 2026 13:42 ET, CUSIP U2069EAE0 144A line same as stored; 4 trades that day; registered line 21873SAK4 80.48 same day not substituted per stored precedent. Stored was 80.75 @2026-12-24.",
         "quote_kind": "close_clean"
       }
     },
@@ -107,9 +107,9 @@
       "note": "项目层 SPV，背后是 AWS 10-15 年租约 → L2 真正的主题指标。这条走阔才是论点崩坏",
       "is_l2_benchmark": true,
       "quote": {
-        "price": 99.0,
-        "as_of": "2026-12-24",
-        "source": "https://bondterminal.com/calculator/US09216NAA81 last close 24 Dec 2026 price 99.00 yield to worst 6.44%, CUSIP 09216NAA8 (alternate ISIN USU0921NAA01 144A); stored 98.99 @2026-12-23. L2 benchmark, AWS tenant.",
+        "price": 99.24,
+        "as_of": "2026-12-28",
+        "source": "https://bondterminal.com/calculator/US09216NAA81 last close 28 Dec 2026 price 99.24 yield to worst 6.36%, CUSIP 09216NAA8 (alternate ISIN USU0921NAA01 144A). L2 benchmark, AWS tenant. Stored was 99.00 @2026-12-24.",
         "quote_kind": "close_clean"
       }
     },
@@ -147,9 +147,9 @@
       "rating_cohort": null,
       "note": "零息转债，同上仅参考",
       "quote": {
-        "price": 47.63,
-        "as_of": "2026-12-22",
-        "source": "https://news.kilambi.com/leverage/bond-watch/ : REFERENCE ONLY (convert, not_applicable for spread判定). CUSIP 46270CAF6 last print 47.63 on 22 Dec 2026, 26 trades; zero coupon, clean=full.",
+        "price": 49.35,
+        "as_of": "2026-12-28",
+        "source": "https://news.kilambi.com/leverage/bond/46270caf6/ : REFERENCE ONLY (convert, not_applicable for spread判定). CUSIP 46270CAF6 TRACE last print 49.35 on 28 Dec 2026 16:08 ET, 2 trades that day; zero coupon, clean=full. Stored was 47.63 @2026-12-22.",
         "quote_kind": "close_clean"
       }
     }
@@ -755,6 +755,20 @@
         "status": "priced",
         "purpose": "Build Bethune AI data center leased to Nebius",
         "source": "https://news.kilambi.com/stories/2026-12-23-azur-datacenter-250-million-debt-nebius-bethune/ announced 2026-12-23, Chetwode adviser to lender; EUR250mm so size_usd_mm null (no FX conversion); 'closed' in source, priced is nearest enum."
+      },
+      {
+        "date": "2026-12-24",
+        "issuer": "Soluna Holdings, Inc.",
+        "instrument": "Delayed-draw promissory note, maximum $40mm principal, $15mm funded at initial closing (remaining $25mm by mutual consent within 15 months); unsecured, 0% interest (18% on uncured default), matures 2028-03-24, ten monthly $1.5mm installments Feb-Nov 2027 plus 5% payment premium each; warrant for 10,050,251 shares at $0.45, 24 months; four wind subsidiaries guarantee",
+        "size_usd_mm": 15,
+        "base_rate": "FIXED",
+        "initial_spread_bp": null,
+        "final_spread_bp": null,
+        "initial_oid": null,
+        "final_oid": 90.0,
+        "status": "priced",
+        "purpose": "Transaction costs, up to $2mm equity restructuring expenses, capital contribution to contemplated joint venture with Applied Digital, general working capital",
+        "source": "Issuer 8-K filed 2026-12-28 (accession 0001493152-26-058446) via https://newsfilter.io/articles/soluna-holdings-inc-8-k-item-1-01-d7bd9d49a71f544e9962d8ecd38aa730 and https://btw.media/en/soluna-ya-ii-zero-coupon-15m-note : entered 2026-12-24 with YA II PN, Ltd.; $15mm note and warrant purchased for $13.5mm = 90% of principal (final_oid 90.0); no initial talk disclosed. Small issuer, not previously in deals[]. size_usd_mm is funded amount, facility maximum $40mm in instrument text."
       }
     ]
   },
