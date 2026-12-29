@@ -45,9 +45,9 @@
       "note": "公司层无担保高收益债，本组规模最大 → 作为 L1 基准债",
       "is_l1_benchmark": true,
       "quote": {
-        "price": 81.44,
-        "as_of": "2026-12-23",
-        "source": "https://news.kilambi.com/leverage/bond-watch/ TRACE last print 81.44 on 23 Dec 2026, 24 trades, CUSIP U2069EAC4 144A line; stored 81.49 same date/CUSIP - page revised. Registered line 21873SAG3 81.71 on 24 Dec 2026, 52 trades, not substituted per stored precedent. L1 benchmark.",
+        "price": 81.58,
+        "as_of": "2026-12-28",
+        "source": "https://news.kilambi.com/leverage/bond/u2069eac4/ TRACE last print 81.58 on 28 Dec 2026 14:51 ET, CUSIP U2069EAC4 144A line same as stored; registered line 21873SAG3 82.01 same day not substituted per stored precedent. L1 benchmark. Postclose run: quote_kind close_clean per SKILL.md table.",
         "quote_kind": "close_clean"
       }
     },
@@ -127,9 +127,9 @@
       "rating_cohort": null,
       "note": "转债：利差被期权价值污染，不可直读为纯信用利差 → 仅参考，不参与任何判定",
       "quote": {
-        "price": 40.06,
-        "as_of": "2026-12-22",
-        "source": "https://news.kilambi.com/leverage/bond-watch/ : REFERENCE ONLY (convert, not_applicable for spread判定). CUSIP 46270CAL3 last print 40.06 on 22 Dec 2026, 22 trades; clean/dirty not stated, TRACE print treated as clean per stored precedent.",
+        "price": 41.46,
+        "as_of": "2026-12-28",
+        "source": "https://news.kilambi.com/leverage/bond/46270cal3/ : REFERENCE ONLY (convert, not_applicable for spread判定). CUSIP 46270CAL3 TRACE last print 41.46 on 28 Dec 2026 11:32 ET, 2 trades that day; clean/dirty not stated, TRACE print treated as clean per stored precedent. Postclose run: quote_kind close_clean per SKILL.md table.",
         "quote_kind": "close_clean"
       }
     },
