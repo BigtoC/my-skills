@@ -24,9 +24,9 @@
       "rating_cohort": "single_b",
       "note": "公司层无担保高收益债",
       "quote": {
-        "price": 81.1,
+        "price": 80.67,
         "as_of": "2026-12-29",
-        "source": "https://news.kilambi.com/leverage/bond/u2069eae0/ TRACE last print 81.10 on 29 Dec 2026 13:52 ET, CUSIP U2069EAE0 144A line same as stored; 5 trades that day; registered line 21873SAK4 not substituted per stored precedent. Postclose run: quote_kind close_clean per SKILL.md table.",
+        "source": "https://news.kilambi.com/leverage/bond/u2069eae0/ TRACE last print 80.67 on 29 Dec 2026 17:25 ET, CUSIP U2069EAE0 144A line same as stored; 6 trades that day; stored was 81.10 @29 Dec 13:52 ET (earlier same-day print, superseded by later print). Registered line 21873SAK4 not substituted per stored precedent.",
         "quote_kind": "close_clean"
       }
     },
@@ -45,10 +45,10 @@
       "note": "公司层无担保高收益债，本组规模最大 → 作为 L1 基准债",
       "is_l1_benchmark": true,
       "quote": {
-        "price": 83.8,
-        "as_of": "2026-12-29",
-        "source": "https://news.kilambi.com/leverage/bond/u2069eac4/ TRACE last print 83.80 on 29 Dec 2026 15:38 ET, CUSIP U2069EAC4 144A line same as stored; 2 trades that day; registered line not substituted per stored precedent. L1 benchmark. Postclose run: quote_kind close_clean per SKILL.md table.",
-        "quote_kind": "close_clean"
+        "price": 82.74,
+        "as_of": "2026-12-30",
+        "source": "https://news.kilambi.com/leverage/bond/u2069eac4/ TRACE last print 82.74 on 30 Dec 2026 07:00 ET, CUSIP U2069EAC4 144A line same as stored; 1 trade that day so far; prior prints 82.05 @29 Dec 17:25 ET and stored 83.80 @29 Dec 15:38 ET. as_of=RUN_DATE so quote_kind intraday_indicative per dispatch rule. L1 benchmark.",
+        "quote_kind": "intraday_indicative"
       }
     },
     {
@@ -67,7 +67,7 @@
       "quote": {
         "price": 82.0,
         "as_of": "2026-12-29",
-        "source": "https://news.kilambi.com/leverage/bond/u2069eab6/ TRACE last print 82.00 on 29 Dec 2026 11:16 ET, CUSIP U2069EAB6 144A line same as stored; 3 trades that day per activity table (4 prints listed); registered line 21873SAC2 not substituted per stored precedent. Postclose run: quote_kind close_clean per SKILL.md table.",
+        "source": "https://news.kilambi.com/leverage/bond/u2069eab6/ TRACE last print 82.00 on 29 Dec 2026 11:16 ET, CUSIP U2069EAB6 144A line same as stored; unchanged vs stored. Registered line 21873SAC2 not substituted per stored precedent.",
         "quote_kind": "close_clean"
       }
     },
@@ -107,9 +107,9 @@
       "note": "项目层 SPV，背后是 AWS 10-15 年租约 → L2 真正的主题指标。这条走阔才是论点崩坏",
       "is_l2_benchmark": true,
       "quote": {
-        "price": 99.24,
-        "as_of": "2026-12-28",
-        "source": "https://bondterminal.com/calculator/US09216NAA81 last close 28 Dec 2026 price 99.24 yield to worst 6.36%, CUSIP 09216NAA8 (alternate ISIN USU0921NAA01 144A). L2 benchmark, AWS tenant. Stored was 99.00 @2026-12-24.",
+        "price": 99.23,
+        "as_of": "2026-12-29",
+        "source": "https://bondterminal.com/calculator/US09216NAA81 last close 29 Dec 2026 price 99.23 yield to worst 6.36%, CUSIP 09216NAA8 (alternate ISIN USU0921NAA01 144A). L2 benchmark, AWS tenant. Stored was 99.24 @2026-12-28.",
         "quote_kind": "close_clean"
       }
     },
@@ -129,7 +129,7 @@
       "quote": {
         "price": 41.46,
         "as_of": "2026-12-28",
-        "source": "https://news.kilambi.com/leverage/bond/46270cal3/ : REFERENCE ONLY (convert, not_applicable for spread判定). CUSIP 46270CAL3 TRACE last print 41.46 on 28 Dec 2026 11:32 ET, 2 trades that day; clean/dirty not stated, TRACE print treated as clean per stored precedent. Postclose run: quote_kind close_clean per SKILL.md table.",
+        "source": "https://news.kilambi.com/leverage/bond/46270cal3/ : REFERENCE ONLY (convert, not_applicable for spread判定). CUSIP 46270CAL3 TRACE last print 41.46 on 28 Dec 2026 11:32 ET, no newer print; unchanged vs stored. Clean/dirty not stated, TRACE print treated as clean per stored precedent.",
         "quote_kind": "close_clean"
       }
     },
@@ -149,7 +149,7 @@
       "quote": {
         "price": 50.45,
         "as_of": "2026-12-29",
-        "source": "https://news.kilambi.com/leverage/bond/46270caf6/ : REFERENCE ONLY (convert, not_applicable for spread判定). CUSIP 46270CAF6 TRACE last print 50.45 on 29 Dec 2026 15:00 ET, 2 trades that day; zero coupon, clean=full. Postclose run: quote_kind close_clean per SKILL.md table.",
+        "source": "https://news.kilambi.com/leverage/bond/46270caf6/ : REFERENCE ONLY (convert, not_applicable for spread判定). CUSIP 46270CAF6 TRACE last print 50.45 on 29 Dec 2026 15:00 ET, no newer print; unchanged vs stored; zero coupon, clean=full.",
         "quote_kind": "close_clean"
       }
     }
@@ -783,6 +783,20 @@
         "status": "priced",
         "purpose": "Transaction costs, up to $2mm equity restructuring expenses, capital contribution to contemplated joint venture with Applied Digital, general working capital",
         "source": "Issuer 8-K filed 2026-12-28 (accession 0001493152-26-058446) via https://newsfilter.io/articles/soluna-holdings-inc-8-k-item-1-01-d7bd9d49a71f544e9962d8ecd38aa730 and https://btw.media/en/soluna-ya-ii-zero-coupon-15m-note : entered 2026-12-24 with YA II PN, Ltd.; $15mm note and warrant purchased for $13.5mm = 90% of principal (final_oid 90.0); no initial talk disclosed. Small issuer, not previously in deals[]. size_usd_mm is funded amount, facility maximum $40mm in instrument text."
+      },
+      {
+        "date": "2026-12-29",
+        "issuer": "Google LLC / Mosaic Ventures LLC / Design LLC (Project Rancho, Lea County, New Mexico)",
+        "instrument": "Industrial revenue bonds up to $130bn ceiling (plus ~$4.8bn solar) approved 2026-11-19; New Mexico Supreme Court stay 2026-12-29 bars closing/issuance/sale/delivery/escrow release pending further order; closing had been set 2026-12-30; responses due 2027-01-05",
+        "size_usd_mm": 130000,
+        "base_rate": null,
+        "initial_spread_bp": null,
+        "final_spread_bp": null,
+        "initial_oid": null,
+        "final_oid": null,
+        "status": "postponed",
+        "purpose": "Project Rancho data center (near Hobbs, NM); $130bn is a bond ceiling, not committed construction spending; stay is not a merits ruling; cause is transparency/finance-law litigation, not market pricing",
+        "source": "https://intelligenews.com/en/news/new-mexico-supreme-court-stays-google-data-center-bonds/ (event 29 Dec 2026, published 30 Dec 2026) and https://chipdispatch.com/articles/130b-google-bond-freeze-puts-1-000-jobs-on-the-line . Not a marketed neocloud bond/loan pulled; hyperscaler project IRB frozen by court stay. Pricing terms undisclosed -> null, not estimated. Parent to decide inclusion; cf. stored Digi Power X / Nscale postponed entries."
       }
     ]
   },
