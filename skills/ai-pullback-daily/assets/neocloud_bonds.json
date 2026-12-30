@@ -24,9 +24,9 @@
       "rating_cohort": "single_b",
       "note": "公司层无担保高收益债",
       "quote": {
-        "price": 80.65,
-        "as_of": "2026-12-28",
-        "source": "https://news.kilambi.com/leverage/bond/u2069eae0/ TRACE last print 80.65 on 28 Dec 2026 13:42 ET, CUSIP U2069EAE0 144A line same as stored; 4 trades that day; registered line 21873SAK4 80.48 same day not substituted per stored precedent. Stored was 80.75 @2026-12-24.",
+        "price": 81.1,
+        "as_of": "2026-12-29",
+        "source": "https://news.kilambi.com/leverage/bond/u2069eae0/ TRACE last print 81.10 on 29 Dec 2026 13:52 ET, CUSIP U2069EAE0 144A line same as stored; 5 trades that day; registered line 21873SAK4 not substituted per stored precedent. Postclose run: quote_kind close_clean per SKILL.md table.",
         "quote_kind": "close_clean"
       }
     },
@@ -45,9 +45,9 @@
       "note": "公司层无担保高收益债，本组规模最大 → 作为 L1 基准债",
       "is_l1_benchmark": true,
       "quote": {
-        "price": 81.58,
-        "as_of": "2026-12-28",
-        "source": "https://news.kilambi.com/leverage/bond/u2069eac4/ TRACE last print 81.58 on 28 Dec 2026 14:51 ET, CUSIP U2069EAC4 144A line same as stored; registered line 21873SAG3 82.01 same day not substituted per stored precedent. L1 benchmark. Postclose run: quote_kind close_clean per SKILL.md table.",
+        "price": 83.8,
+        "as_of": "2026-12-29",
+        "source": "https://news.kilambi.com/leverage/bond/u2069eac4/ TRACE last print 83.80 on 29 Dec 2026 15:38 ET, CUSIP U2069EAC4 144A line same as stored; 2 trades that day; registered line not substituted per stored precedent. L1 benchmark. Postclose run: quote_kind close_clean per SKILL.md table.",
         "quote_kind": "close_clean"
       }
     },
@@ -65,9 +65,9 @@
       "rating_cohort": "single_b",
       "note": "公司层无担保高收益债",
       "quote": {
-        "price": 81.43,
-        "as_of": "2026-12-23",
-        "source": "https://news.kilambi.com/leverage/bond-watch/ TRACE last print 81.43 on 23 Dec 2026, 21 trades, CUSIP U2069EAB6 144A line; NOTE stored quote was 81.00/24 trades same date/CUSIP - page has since updated, parent to decide overwrite. Registered line 21873SAC2 81.29 on 23 Dec 2026, 48 trades, not substituted.",
+        "price": 82.0,
+        "as_of": "2026-12-29",
+        "source": "https://news.kilambi.com/leverage/bond/u2069eab6/ TRACE last print 82.00 on 29 Dec 2026 11:16 ET, CUSIP U2069EAB6 144A line same as stored; 3 trades that day per activity table (4 prints listed); registered line 21873SAC2 not substituted per stored precedent. Postclose run: quote_kind close_clean per SKILL.md table.",
         "quote_kind": "close_clean"
       }
     },
@@ -147,9 +147,9 @@
       "rating_cohort": null,
       "note": "零息转债，同上仅参考",
       "quote": {
-        "price": 49.35,
-        "as_of": "2026-12-28",
-        "source": "https://news.kilambi.com/leverage/bond/46270caf6/ : REFERENCE ONLY (convert, not_applicable for spread判定). CUSIP 46270CAF6 TRACE last print 49.35 on 28 Dec 2026 16:08 ET, 2 trades that day; zero coupon, clean=full. Stored was 47.63 @2026-12-22.",
+        "price": 50.45,
+        "as_of": "2026-12-29",
+        "source": "https://news.kilambi.com/leverage/bond/46270caf6/ : REFERENCE ONLY (convert, not_applicable for spread判定). CUSIP 46270CAF6 TRACE last print 50.45 on 29 Dec 2026 15:00 ET, 2 trades that day; zero coupon, clean=full. Postclose run: quote_kind close_clean per SKILL.md table.",
         "quote_kind": "close_clean"
       }
     }
@@ -161,6 +161,20 @@
       "spread_bp 用基准利率(SOFR/UST)之上的点数；oid 是发行折价(面值100)。脚本按 SOFR 折算全包成本。"
     ],
     "deals": [
+      {
+        "date": "2026-12-29",
+        "issuer": "Digi Power X Inc. (Columbiana, Alabama AI campus)",
+        "instrument": "Previously announced $200mm project financing; closing now targeted Q1 2027 vs previous Q4 2026 target; Phase 2 (25 MW) contingent on closing, subject to lender diligence/final terms/definitive documentation",
+        "size_usd_mm": 200,
+        "base_rate": null,
+        "initial_spread_bp": null,
+        "final_spread_bp": null,
+        "initial_oid": null,
+        "final_oid": null,
+        "status": "postponed",
+        "purpose": "Alabama AI campus Phase 2 (25 MW) expansion; delay attributed by issuer to structuring a dedicated project entity and transferring contracts/assets incl. utility agreements",
+        "source": "Issuer release 2026-12-29 via Morningstar/ACCESS Newswire https://www.morningstar.com/news/accesswire/1566099msn/digi-power-x-receives-214-million-customer-deposit-for-1716-million-16-mw-ai-compute-contract : 'closing now targeted for the first quarter of 2027, compared with the previous fourth-quarter 2026 target'. Not a marketed bond/loan pulled; unmarketed project-financing closing-target slip, small issuer not on named list. Pricing terms undisclosed -> null, not estimated."
+      },
       {
         "date": "2026-12-22",
         "issuer": "Duos Technologies Group, Inc. (Duos Edge AI)",
