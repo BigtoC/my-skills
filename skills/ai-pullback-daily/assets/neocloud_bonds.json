@@ -24,9 +24,9 @@
       "rating_cohort": "single_b",
       "note": "公司层无担保高收益债",
       "quote": {
-        "price": 80.67,
-        "as_of": "2026-12-29",
-        "source": "https://news.kilambi.com/leverage/bond/u2069eae0/ TRACE last print 80.67 on 29 Dec 2026 17:25 ET, CUSIP U2069EAE0 144A line same as stored; 6 trades that day; stored was 81.10 @29 Dec 13:52 ET (earlier same-day print, superseded by later print). Registered line 21873SAK4 not substituted per stored precedent.",
+        "price": 80.85,
+        "as_of": "2026-12-30",
+        "source": "https://news.kilambi.com/leverage/bond/u2069eae0/ TRACE last print 80.85 on 30 Dec 2026 11:25 ET, CUSIP U2069EAE0 144A line same as stored; 2 trades that day; accrued 4.41, dirty 85.26 shown separately; stored was 80.67 @2026-12-29. Registered line 21873SAK4 not substituted per stored precedent.",
         "quote_kind": "close_clean"
       }
     },
@@ -45,10 +45,10 @@
       "note": "公司层无担保高收益债，本组规模最大 → 作为 L1 基准债",
       "is_l1_benchmark": true,
       "quote": {
-        "price": 82.74,
+        "price": 82.5,
         "as_of": "2026-12-30",
-        "source": "https://news.kilambi.com/leverage/bond/u2069eac4/ TRACE last print 82.74 on 30 Dec 2026 07:00 ET, CUSIP U2069EAC4 144A line same as stored; 1 trade that day so far; prior prints 82.05 @29 Dec 17:25 ET and stored 83.80 @29 Dec 15:38 ET. as_of=RUN_DATE so quote_kind intraday_indicative per dispatch rule. L1 benchmark.",
-        "quote_kind": "intraday_indicative"
+        "source": "https://news.kilambi.com/leverage/bond/u2069eac4/ TRACE last print 82.50 on 30 Dec 2026 15:37 ET, CUSIP U2069EAC4 144A line same as stored; 8 trades that day (07:00 print 82.74 was the stored intraday_indicative, superseded); accrued 2.41, dirty 84.91 shown separately. L1 benchmark.",
+        "quote_kind": "close_clean"
       }
     },
     {
@@ -65,9 +65,9 @@
       "rating_cohort": "single_b",
       "note": "公司层无担保高收益债",
       "quote": {
-        "price": 82.0,
-        "as_of": "2026-12-29",
-        "source": "https://news.kilambi.com/leverage/bond/u2069eab6/ TRACE last print 82.00 on 29 Dec 2026 11:16 ET, CUSIP U2069EAB6 144A line same as stored; unchanged vs stored. Registered line 21873SAC2 not substituted per stored precedent.",
+        "price": 82.25,
+        "as_of": "2026-12-30",
+        "source": "https://news.kilambi.com/leverage/bond/u2069eab6/ TRACE last print 82.25 on 30 Dec 2026 15:28 ET, CUSIP U2069EAB6 144A line same as stored; 3 trades that day; accrued 3.73, dirty 85.97 shown separately; stored was 82.00 @2026-12-29. Registered line 21873SAC2 not substituted per stored precedent.",
         "quote_kind": "close_clean"
       }
     },
@@ -127,9 +127,9 @@
       "rating_cohort": null,
       "note": "转债：利差被期权价值污染，不可直读为纯信用利差 → 仅参考，不参与任何判定",
       "quote": {
-        "price": 41.46,
-        "as_of": "2026-12-28",
-        "source": "https://news.kilambi.com/leverage/bond/46270cal3/ : REFERENCE ONLY (convert, not_applicable for spread判定). CUSIP 46270CAL3 TRACE last print 41.46 on 28 Dec 2026 11:32 ET, no newer print; unchanged vs stored. Clean/dirty not stated, TRACE print treated as clean per stored precedent.",
+        "price": 41.47,
+        "as_of": "2026-12-30",
+        "source": "https://news.kilambi.com/leverage/bond/46270cal3/ : REFERENCE ONLY (convert, not_applicable for spread判定). CUSIP 46270CAL3 TRACE last print 41.47 on 30 Dec 2026 14:58 ET, 1 trade that day; accrued 0.08, dirty 41.55 shown separately; stored was 41.46 @2026-12-28.",
         "quote_kind": "close_clean"
       }
     },
@@ -149,7 +149,7 @@
       "quote": {
         "price": 50.45,
         "as_of": "2026-12-29",
-        "source": "https://news.kilambi.com/leverage/bond/46270caf6/ : REFERENCE ONLY (convert, not_applicable for spread判定). CUSIP 46270CAF6 TRACE last print 50.45 on 29 Dec 2026 15:00 ET, no newer print; unchanged vs stored; zero coupon, clean=full.",
+        "source": "https://news.kilambi.com/leverage/bond/46270caf6/ : REFERENCE ONLY (convert, not_applicable for spread判定). CUSIP 46270CAF6 TRACE last print 50.45 on 29 Dec 2026 15:00 ET, no 30 Dec print; unchanged vs stored; zero coupon, clean=full.",
         "quote_kind": "close_clean"
       }
     }
@@ -797,6 +797,20 @@
         "status": "postponed",
         "purpose": "Project Rancho data center (near Hobbs, NM); $130bn is a bond ceiling, not committed construction spending; stay is not a merits ruling; cause is transparency/finance-law litigation, not market pricing",
         "source": "https://intelligenews.com/en/news/new-mexico-supreme-court-stays-google-data-center-bonds/ (event 29 Dec 2026, published 30 Dec 2026) and https://chipdispatch.com/articles/130b-google-bond-freeze-puts-1-000-jobs-on-the-line . Not a marketed neocloud bond/loan pulled; hyperscaler project IRB frozen by court stay. Pricing terms undisclosed -> null, not estimated. Parent to decide inclusion; cf. stored Digi Power X / Nscale postponed entries."
+      },
+      {
+        "date": "2026-12-30",
+        "issuer": "Stark Focus Group, Inc. (to rename Barry AI Holdings; Albury Technology Park developer, Sharon AI site)",
+        "instrument": "6.00% Convertible Senior Notes due 2030, part of initial US$180mm private placement (within up to US$280mm package); US$119mm US investors incl. US$100mm subscribed by Sharon AI, US$58.5mm Australian investors; cash interest semi-annual, step-ups to 9%/12% reported (conditions not read); expected close on/about 2027-01-06 (US) / 2027-01-14 (AU)",
+        "size_usd_mm": 177.5,
+        "base_rate": "FIXED",
+        "initial_spread_bp": null,
+        "final_spread_bp": null,
+        "initial_oid": null,
+        "final_oid": null,
+        "status": "priced",
+        "purpose": "Develop Albury Technology Park (NSW) first 80 MW; acquire 302-hectare site via separate US$40mm secured convertible note",
+        "source": "Deal Announcements 2026-12-30 https://dealannouncements.com/articles/stark-focus-group-locks-up-to-280m-for-albury-data-center-park and Tested Intelligence https://testedintelligence.com/sharon-ai-330m-financing-albury/ : definitive agreements announced Dec 30, 2026; $177.5mm 6.00% convertible senior notes due 2030. Secondary sources only, no issuer filing read; 'priced' is nearest enum (agreements signed, closing expected Jan 2027). Fixed-rate convertible: no SOFR spread/OID disclosed -> null, not estimated. Small/non-named issuer, Sharon AI-adjacent. Related same-day Sharon AI US$330mm financing is equity units (8,652,334 units @ US$38.14 + warrants), not debt, not recorded as a deal."
       }
     ]
   },
