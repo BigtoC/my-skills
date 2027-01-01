@@ -47,8 +47,8 @@
       "quote": {
         "price": 81.63,
         "as_of": "2026-12-31",
-        "source": "https://news.kilambi.com/leverage/bond/u2069eac4/ TRACE print 81.63 on 31 Dec 2026 07:38 ET (single $4K print, premarket), CUSIP U2069EAC4 144A; as_of=run date so quote_kind=intraday_indicative, never 30d baseline; prior close_clean 82.50 @2026-12-30 15:37 ET (8 trades); accrued 2.41, dirty 84.04 shown separately. L1 benchmark. Parent may prefer retaining 82.50 close_clean if tiny intraday print not wanted - both recorded here.",
-        "quote_kind": "intraday_indicative"
+        "source": "https://news.kilambi.com/leverage/bond-watch/ TRACE last print 81.63 on 31 Dec 2026, CUSIP U2069EAC4 144A line same as stored (13 trades that day per bond-watch; first print 07:38 ET $4K); postclose run so quote_kind=close_clean explicit. Registered twin 21873SAG3 printed 80.76 @13:09 ET - not substituted, basis noted. Prior close_clean 82.50 @2026-12-30. L1 benchmark.",
+        "quote_kind": "close_clean"
       }
     },
     {
@@ -65,9 +65,9 @@
       "rating_cohort": "single_b",
       "note": "公司层无担保高收益债",
       "quote": {
-        "price": 82.31,
-        "as_of": "2026-12-30",
-        "source": "https://news.kilambi.com/leverage/bond/u2069eab6/ TRACE last print 82.31 on 30 Dec 2026 17:19 ET, CUSIP U2069EAB6 144A; supersedes stored 82.25 @15:28 same day (late print); 4 trades that day, no 31 Dec print; accrued 3.73, dirty 86.03 shown separately. Registered line 21873SAC2 not substituted.",
+        "price": 80.87,
+        "as_of": "2026-12-31",
+        "source": "https://news.kilambi.com/leverage/bond/u2069eab6/ TRACE last print 80.87 on 31 Dec 2026 11:10 ET, CUSIP U2069EAB6 144A same line; tiny $2K prints only that day, treat with caution; postclose quote_kind=close_clean. Prior 82.31 @2026-12-30. Registered line 21873SAC2 81.54 not substituted.",
         "quote_kind": "close_clean"
       }
     },
@@ -127,9 +127,9 @@
       "rating_cohort": null,
       "note": "转债：利差被期权价值污染，不可直读为纯信用利差 → 仅参考，不参与任何判定",
       "quote": {
-        "price": 41.47,
-        "as_of": "2026-12-30",
-        "source": "https://news.kilambi.com/leverage/bond/46270cal3/ : REFERENCE ONLY (convert, not_applicable for spread). CUSIP 46270CAL3 TRACE last print 41.47 on 30 Dec 2026 14:58 ET, 1 trade; accrued 0.08, dirty 41.55 separate; unchanged vs stored.",
+        "price": 40.46,
+        "as_of": "2026-12-31",
+        "source": "https://news.kilambi.com/leverage/bond/46270cal3/ REFERENCE ONLY (convert). CUSIP 46270CAL3 TRACE last print 40.46 on 31 Dec 2026 15:54 ET; accrued 0.08 dirty 40.54 separate; postclose quote_kind=close_clean. Prior 41.47 @2026-12-30.",
         "quote_kind": "close_clean"
       }
     },
