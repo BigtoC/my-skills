@@ -86,9 +86,9 @@
       "rating_cohort": "single_b",
       "note": "欧元计价，不与美债曲线比；只对 EUR HY 指数(BAMLHE00EHYIOAS)做相对比较",
       "quote": {
-        "price": 75.52,
-        "as_of": "2026-12-30",
-        "source": "https://glitchinthecredit.com/signals/neocloud-bonds/ citing BondTerminal prices Dec 30 2026: euro 2032s 75.52 (secondary relay, single source, unverified; source does not explicitly label clean vs dirty - treated as clean close consistent with stored treatment). NEWER than stored 75.28 @2026-12-29. No 31 Dec / 1 Jan price found. EUR: absolute spread N/A.",
+        "price": 75.16,
+        "as_of": "2026-12-31",
+        "source": "https://glitchinthecredit.com/signals/neocloud-bonds/ citing BondTerminal prices Dec 31 2026: euro 2032s 75.16 (secondary relay, single source, unverified; clean/dirty not labelled, treated as clean close consistent with stored). Prior 75.52 @2026-12-30. EUR: absolute spread N/A.",
         "quote_kind": "close_clean"
       }
     },
